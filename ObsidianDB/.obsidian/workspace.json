@@ -68,7 +68,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -246,16 +246,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf71888b9b65e67a",
+  "active": "5cb1c296bf1df584",
   "lastOpenFiles": [
-    "C++/Собеседование/A4/А4. Краткий ответ по вопросам ДЗ№4.md",
     "C++/Multithreading/atomic.md",
+    "C++/Собеседование/A3/А3. Краткий ответ по вопросам ДЗ№3.md",
+    "C++/Собеседование/A4/А4. Краткий ответ по вопросам ДЗ№4.md",
     "C++/Multithreading/0100 - Введение.md",
     "C++/Multithreading/0101 - Передача объектов в поток.md",
     "C++/Multithreading/0200 - Примитивы синхронизации.md",
     "sdsdds.md",
     "ывыв.md",
-    "C++/Собеседование/A3/А3. Краткий ответ по вопросам ДЗ№3.md",
     "C++/Собеседование/A3/map.md",
     "TCP - конспект для повторения.md",
     "C++/Untitled.md",
