@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Multithreading/atomic.md",
+                "file": "C++/Собеседование/A4/А4. Краткий ответ по вопросам ДЗ№4.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "atomic"
+              "title": "А4. Краткий ответ по вопросам ДЗ№4"
             }
           }
         ]
@@ -201,13 +201,13 @@
   },
   "active": "5cb1c296bf1df584",
   "lastOpenFiles": [
+    "C++/Multithreading/atomic.md",
     "C++/Собеседование/A4/_tmp_602996_1ac764c9",
     "C++/Собеседование/A4/А4. Краткий ответ по вопросам ДЗ№4.md",
     "C++/Собеседование/A4/_tmp_432074_0751b04a",
     "C++/Собеседование/A4/_tmp_299317_02611aac",
     "sdsdds.md",
     "C++/Собеседование/A4/_tmp_639307_052ee9ff",
-    "C++/Multithreading/atomic.md",
     "C++/Собеседование/A3/А3. Краткий ответ по вопросам ДЗ№3.md",
     "C++/Multithreading/0100 - Введение.md",
     "C++/Multithreading/0101 - Передача объектов в поток.md",
@@ -238,7 +238,6 @@
     "C++/Собеседование/A3/Организация памяти процессора.md",
     "C++/Собеседование/A3/shared_ptr.md",
     "C++/Собеседование/A3/perf.md",
-    "цуцуцу/Без названия",
     "C++/Собеседование/A3/Диаграмма без названия.drawio.svg",
     "Pasted image 20261004161831.png",
     "Pasted image 20261004161834.png",
