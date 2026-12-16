@@ -169,6 +169,8 @@ public:
   using value_type = T;
   using propagate_on_container_move_assignment = std::true_type;
   using is_always_equal = std::true_type;
+  
+  template <typename U> ExampleSTLAllocator(const ExampleSTLAllocator<U>&) noexcept {}
 
   T *allocate(std::size_t n) {
     if (n > std::numeric_limits<std::size_t>::max() / sizeof(T)) {
