@@ -105,5 +105,40 @@ public:
 };
 ```
 
-
+```
+#include <limits>
+#include <type_traits>
+template <typename T>
+class ArenaAllocator {
+    Arena* arena_;
+    template <typename U>
+    friend class ArenaAllocator;
+public:
+    using value_type = T;
+    // Разрешаем перемещать и менять аллокатор вместе с контейнером
+    using propagate_on_container_move_assignment = std::true_type;
+    using propagate_on_container_swap = std::true_type;
+    explicit ArenaAllocator(Arena& arena) noexcept : arena_(&arena) {}
+    template <typename U>
+    ArenaAllocator(const ArenaAllocator<U>& other) noexcept
+        : arena_(other.arena_) {}
+    T* allocate(std::size_t n) {
+        if (n > std::numeric_limits<std::size_t>::max() / sizeof(T)) {
+            throw std::bad_array_new_length();
+        }
+        return static_cast<T*>(arena_->allocate(n * sizeof(T), alignof(T)));
+    }
+    void deallocate(T*, std::size_t) noexcept {
+        // В линейной арене отдельные блоки не освобождаются
+    }
+    template <typename U>
+    bool operator==(const ArenaAllocator<U>& other) const noexcept {
+        return arena_ == other.arena_;
+    }
+    template <typename U>
+    bool operator!=(const ArenaAllocator<U>& other) const noexcept {
+        return arena_ != other.arena_;
+    }
+};
+```
 
