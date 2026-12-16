@@ -51,4 +51,4 @@ bool operator!=(const SimpleAllocator<T>&, const SimpleAllocator<U>&) noexcept {
 
 
 Стратегия POCMA (`propagate_on_container_move_assignment`)
-Если true, то контейнер v1 разрешает заменить свой аллокатор на аллокатор из v2. О 
+Если true, то контейнер v1 разрешает заменить свой аллокатор на аллокатор из v2. Освобождает память из arena1, перевешивает указатель на данные v2 и перемещает сам  
