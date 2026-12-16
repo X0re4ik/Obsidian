@@ -14,3 +14,35 @@
 Когда возможно прибегнуть к кастомному алокатору: 
 * Особые трбования к самой памяти -  вектор должен жыть в shared memory или иметь опредленное выравнивание
 
+Минимально работающий алокатор без состояния в C++ выглядит так:
+```C++
+template <typename T>
+struct SimpleAllocator {
+    using value_type = T;
+
+    SimpleAllocator() = default;
+
+    template <typename U>
+    SimpleAllocator(const SimpleAllocator<U>&) noexcept {}
+
+    T* allocate(std::size_t n) {
+        return static_cast<T*>(::operator new(n * sizeof(T)));
+    }
+
+    void deallocate(T* p, std::size_t) noexcept {
+        ::operator delete(p);
+    }
+};
+
+template <typename T, typename U>
+bool operator==(const SimpleAllocator<T>&, const SimpleAllocator<U>&) noexcept {
+    return true;
+}
+
+template <typename T, typename U>
+bool operator!=(const SimpleAllocator<T>&, const SimpleAllocator<U>&) noexcept {
+    return false;
+}
+```
+
+1) 
