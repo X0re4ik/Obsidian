@@ -57,4 +57,5 @@ bool operator!=(const SimpleAllocator<T>&, const SimpleAllocator<U>&) noexcept {
 
 Если false (по умолчанию в `std::vector`), то протсо так забрать память мы не можем, необходимо убедиться, что алокаторы равны между собой (то есть смотрят на одну и ту же арену). Если `v1.get_allocator() == v2.get_allocator()`, то v1 может украсть память у v2, потому что он знает как ее осовобождать, если же нет, то v1 вынужден выделить блок памяти в свой area и поэлементно переместить туа элементы (может сломаться на std::bad_alloc)
 
-Стратегия POCCA (`propagate_on_container_copy_assignment`)
+Стратегия POCCA (`propagate_on_container_copy_assignment`) (`v1 = v2`)
+
