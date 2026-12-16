@@ -6,3 +6,6 @@
 * Buddy
 * Slab
 
+### Какие преимущества есть у стандартного `std::allocator` в `std::vector`?
+
+std::
