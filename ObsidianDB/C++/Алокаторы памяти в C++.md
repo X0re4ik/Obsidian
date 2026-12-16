@@ -182,6 +182,16 @@ public:
   void deallocate(T *ptr, std::size_t n) {
     ::operator delete(ptr, n * sizeof(T));
   }
+  
+  template <typename U>
+  bool operator==(const BaseSTLAllocator &other) const noexcept {
+    return true;
+  }
+
+  template <typename U>
+  bool operator!=(const BaseSTLAllocator &other) const noexcept {
+    return false;
+  }
 };
 ```
 
