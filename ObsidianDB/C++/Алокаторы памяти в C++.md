@@ -50,5 +50,5 @@ bool operator!=(const SimpleAllocator<T>&, const SimpleAllocator<U>&) noexcept {
 2) Зчем нужен копирубщий конструктор `SimpleAllocator(const SimpleAllocator<U>&)`
 
 
-Стратегия POCMA (#### `propagate_on_container_move_assignment`)
-алокатор переезжает,
+Стратегия POCMA (`propagate_on_container_move_assignment`)
+Если true, то контейнер v1 разрешает заменить свой аллокатор на аллокатор из v2. О 
