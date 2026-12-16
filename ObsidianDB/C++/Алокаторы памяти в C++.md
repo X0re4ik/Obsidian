@@ -55,3 +55,4 @@ bool operator!=(const SimpleAllocator<T>&, const SimpleAllocator<U>&) noexcept {
 - O(1)
 - noexcept
 
+Если false, то 
