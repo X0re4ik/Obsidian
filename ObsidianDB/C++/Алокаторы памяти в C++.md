@@ -174,7 +174,7 @@ public:
     if (n > std::numeric_limits<std::size_t>::max() / sizeof(T)) {
       throw std::bad_array_new_length();
     }
-    return ::operator new(n * sizeof(T));
+    return static_cast<T*>(::operator new(n * sizeof(T)));
   }
 
   void deallocate(T *ptr, std::size_t n) {
