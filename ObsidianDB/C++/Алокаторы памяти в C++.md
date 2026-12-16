@@ -170,6 +170,8 @@ public:
   using propagate_on_container_move_assignment = std::true_type;
   using is_always_equal = std::true_type;
   
+  explicit ExampleSTLAllocator() = default;
+  
   template <typename U> ExampleSTLAllocator(const ExampleSTLAllocator<U>&) noexcept {}
 
   T *allocate(std::size_t n) {
@@ -179,17 +181,17 @@ public:
     return static_cast<T*>(::operator new(n * sizeof(T)));
   }
 
-  void deallocate(T *ptr, std::size_t n) {
+  void deallocate(T *ptr, std::size_t n) noexcept {
     ::operator delete(ptr, n * sizeof(T));
   }
   
   template <typename U>
-  bool operator==(const BaseSTLAllocator &other) const noexcept {
+  bool operator==(const ExampleSTLAllocator &other) const noexcept {
     return true;
   }
 
   template <typename U>
-  bool operator!=(const BaseSTLAllocator &other) const noexcept {
+  bool operator!=(const ExampleSTLAllocator &other) const noexcept {
     return false;
   }
 };
