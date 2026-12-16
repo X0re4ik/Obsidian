@@ -164,5 +164,21 @@ public:
 Стандартный аллокатор представляет из себя `stateless`-класс (`stateless` - без хранения состояния, `statefull` - с хранением состояния):
 
 ```C++
+template <typename T> class ExampleSTLAllocator {
+public:
+  using value_type = T;
+  using propagate_on_container_move_assignment = std::true_type;
+  using is_always_equal = std::true_type;
 
+  T *allocate(std::size_t n) {
+    if (n > std::numeric_limits<std::size_t>::max() / sizeof(T)) {
+      throw std::bad_array_new_length();
+    }
+    return ::operator new(n * sizeof(T));
+  }
+
+  void deallocate(T *ptr, std::size_t n) {
+    ::operator delete(ptr, n * sizeof(T));
+  }
+};
 ```
