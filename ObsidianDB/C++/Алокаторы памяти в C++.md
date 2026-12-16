@@ -55,4 +55,4 @@ bool operator!=(const SimpleAllocator<T>&, const SimpleAllocator<U>&) noexcept {
 - O(1)
 - noexcept
 
-Если false, то 
+Если false (по умолчанию в `std::vector`), то протсо так забрать память мы не можем, необходимо убедиться, что алокаторы мжду со
