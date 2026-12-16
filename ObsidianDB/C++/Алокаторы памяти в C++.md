@@ -45,4 +45,5 @@ bool operator!=(const SimpleAllocator<T>&, const SimpleAllocator<U>&) noexcept {
 }
 ```
 
-1) 
+1) Зачем операторы `operator!=` и `operator==`
+2) Зчем нужен копирубщий констр
