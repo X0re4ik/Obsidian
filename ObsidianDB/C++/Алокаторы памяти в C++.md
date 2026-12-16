@@ -46,5 +46,5 @@ bool operator!=(const SimpleAllocator<T>&, const SimpleAllocator<U>&) noexcept {
 ```
 
 1) Зачем операторы `operator!=` и `operator==`
-
+Эти операторы служат ответом на вопрос: "может ли аллокатор `a1` освободить память, которую выделил аллокатор `a2`". Для 
 2) Зчем нужен копирубщий конструктор `SimpleAllocator(const SimpleAllocator<U>&)`
