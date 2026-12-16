@@ -59,3 +59,44 @@ bool operator!=(const SimpleAllocator<T>&, const SimpleAllocator<U>&) noexcept {
 
 Стратегия POCCA (`propagate_on_container_copy_assignment`) (`v1 = v2`)
 
+
+```C++
+#include <cstddef>
+#include <memory>
+#include <new>
+
+class Arena {
+
+private:
+  char *buffer_;
+  std::size_t capacity_;
+  std::size_t offset_ = 0;
+
+public:
+  explicit Arena() {}
+
+  void *allocate(std::size_t bytes, std::size_t alignment) {
+
+    // Получаем текущую свободную позицию
+    void *current = buffer_ + offset_;
+
+    // Вычисляем общее доступное простарнство
+    std::size_t space = capacity_ - offset_;
+
+    // TODO
+    if (!std::align(alignment, bytes, current, space)) {
+      throw std::bad_alloc();
+    }
+
+    // Обновляем offset
+    offset_ = (static_cast<char *>(current) - buffer_) + bytes;
+
+    return current;
+  }
+
+  void reset() { offset_ = 0; }
+
+  std::size_t used() { return offset_; }
+};
+```
+
