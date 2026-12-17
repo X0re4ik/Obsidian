@@ -20,6 +20,16 @@ sudo chmod 1777 /var/core-dump/
 sudo sysctl -w kernel.core_pattern=/var/core-dump/core.%e.%p.%t
 ```
 
+3) Сохранить настройку после перезагрузки сервера:
+```bash
+sudo vi /etc/sysctl.d/99-core-pattern.conf
+```
+
+4) Обновить конфигурацию
+```bash
+sudo sysctl --system
+```
+
 ## Настройка core dump
 
 ### systemd-приложение
