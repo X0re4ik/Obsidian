@@ -75,8 +75,10 @@ if (std::align(alignment, bytes, ptr, space) == nullptr) {
 	throw std::bad_alloc();
 }
 
-// alignment смещение (alignof)
-
+// alignment - смещение (alignof)
+// bytes     - количество запрашиваемых байт
+// ptr       - текущий указатель
+// space     - общий размер свободного пространства
 
 ```
 
