@@ -100,4 +100,3 @@ if (std::align(alignment, bytes, ptr, space) == nullptr) {
 # Материал
 
 1) [Расставим точки над структурами C/C++](https://habr.com/ru/articles/142662/)
-2) 
