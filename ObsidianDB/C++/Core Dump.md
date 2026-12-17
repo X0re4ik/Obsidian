@@ -28,7 +28,14 @@ sudo vi /etc/sysctl.d/99-core-pattern.conf
 4) Обновить конфигурацию
 ```bash
 sudo sysctl --system
+
+* Applying /etc/sysctl.d/99-core-pattern.conf ...
+kernel.core_pattern = /var/core-dump/core.%e.%p.%t
 ```
+
+
+
+
 
 ## Настройка core dump
 
