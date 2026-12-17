@@ -15,7 +15,7 @@ https://habr.com/ru/companies/otus/articles/831966/
 Если приложение является systemd, то настройка генерации core dump описывается внтури systemd файла:
 ```text
 [Service]
-ExecStart=/opt/my-app/bin/my_cpp_server
+ExecStart=/tmp/my-app/bin/my_cpp_server
 LimitCORE=infinity
 ExecStopPost=/usr/local/bin/on_app_stop.py
 ```
