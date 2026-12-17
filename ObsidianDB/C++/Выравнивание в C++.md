@@ -82,4 +82,8 @@ if (std::align(alignment, bytes, ptr, space) == nullptr) {
 // space     - общий размер свободного пространства
 ```
 
-`std::align` выравн
+`std::align` выравнивает указатель `ptr` в соовтесвтии с `alignment`, если памяти не хватает (выходим за пределы `space`), то `std::align` вернет `nullptr`.
+
+**Пример**
+
+Программа запросила 6 байт с 
