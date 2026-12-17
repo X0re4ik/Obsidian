@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Выравнивание в C++.md",
+                "file": "C++/Теория \"Выравнивание в C++\".md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Выравнивание в C++"
+              "title": "Теория \"Выравнивание в C++\""
             }
           },
           {
@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Untitled 1.md",
+                "file": "C++/Теория \"Выравнивание в C++\".md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled 1"
+              "title": "Теория \"Выравнивание в C++\""
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -213,13 +214,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1edb9b74c5f105df",
+  "active": "a46aab9c8320a40d",
   "lastOpenFiles": [
-    "C++/Untitled 1.md",
-    "C++/Выравнивание в C++.md",
-    "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
-    "C++/Алокаторы памяти в C++.md",
     "C++/Категории значений в C++.md",
+    "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
+    "C++/Вопросы с собеседований.md",
+    "C++/Теория \"Выравнивание в C++\".md",
+    "C++/Алокаторы памяти в C++.md",
     "Pasted image 20261217161342.png",
     "Pasted image 20261217160243.png",
     "Pasted image 20261217160238.png",
