@@ -12,4 +12,4 @@ https://habr.com/ru/companies/otus/articles/831966/
 
 ### systemd-приложение
 
-Если приложение является systemd
+Если приложение является systemd, то настройка генерации system
