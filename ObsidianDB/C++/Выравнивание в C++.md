@@ -50,4 +50,7 @@ struct Example {
   int i;     // 4 байта
   char d;    // 1 байт
 };
+#pragma pack(pop)
 ```
+
+В примере выравнивание стоит 2 байта, тогда 
