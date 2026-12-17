@@ -13,9 +13,12 @@ https://habr.com/ru/companies/otus/articles/831966/
 ### systemd-приложение
 
 Если приложение является systemd, то настройка генерации core dump описывается внтури systemd файла:
+
 ```text
 [Service]
 ExecStart=/tmp/my-app/bin/my_cpp_server
 LimitCORE=infinity
 ExecStopPost=/usr/local/bin/on_app_stop.py
 ```
+
+По умолчанию все coredump-ы systemd приложений пишутся по пути 
