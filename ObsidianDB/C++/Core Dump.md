@@ -15,7 +15,10 @@ sudo mkdir -p /var/core-dump/
 sudo chmod 1777 /var/core-dump/
 ```
 
-2) Переопредлеить 
+2) Переопредлеить `core_pattern`:
+```bash
+sudo sysctl -w kernel.core_pattern=/var/core-dump/core.%e.%p.%t
+```
 
 ## Настройка core dump
 
