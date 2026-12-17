@@ -51,3 +51,10 @@ ExecStopPost=/usr/local/bin/on_app_stop.py
 ```
 
 По умолчанию все coredump-ы systemd приложений пишутся по пути 
+
+
+Вызвать падение сервиса:
+
+```bash
+sudo systemctl kill --signal=SIGABRT myserver.service
+```
