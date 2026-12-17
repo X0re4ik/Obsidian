@@ -10,10 +10,12 @@ https://habr.com/ru/companies/otus/articles/831966/
 
 
 1) Создать директорию /var/core-dump/
+```bash
+sudo mkdir -p /var/core-dump/
+sudo chmod 1777 /var/core-dump/
 ```
-mkdir -p /var/core-dump/
-chmod 
-```
+
+2) Переопредлеить 
 
 ## Настройка core dump
 
