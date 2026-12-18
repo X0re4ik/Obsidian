@@ -8,49 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "1edb9b74c5f105df",
+            "id": "2fed79d315d9446e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Выравнивание/Теория \"Выравнивание в C++\".md",
+                "file": "sdsd.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Теория \"Выравнивание в C++\""
-            }
-          },
-          {
-            "id": "a46aab9c8320a40d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "C++/Выравнивание/Теория \"Выравнивание в C++\".md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Теория \"Выравнивание в C++\""
-            }
-          },
-          {
-            "id": "8bb392c744893ccc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "C++/Собеседование/A3/А3. Краткий ответ по вопросам ДЗ№3.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "А3. Краткий ответ по вопросам ДЗ№3"
+              "title": "sdsd"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -228,12 +199,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8bb392c744893ccc",
+  "active": "2fed79d315d9446e",
   "lastOpenFiles": [
+    "sdsd.md",
+    "C++/Выравнивание/Теория \"Выравнивание в C++\".md",
+    "C++/Собеседование/A3/А3. Краткий ответ по вопросам ДЗ№3.md",
     "C++/Собеседование/A3/vector.md",
     "C++/Собеседование/A2/А2. Краткий ответ по вопросам ДЗ№2.md",
     "C++/Собеседование/A2/Виртуализация и контейнеризация.md",
-    "C++/Выравнивание/Теория \"Выравнивание в C++\".md",
     "C++/Выравнивание/Вопросы с собеседований.md",
     "C++/Выравнивание",
     "C++/Категории значений в C++.md",
@@ -245,7 +218,6 @@
     "Pasted image 20261217155923.png",
     "Pasted image 20261217155839.png",
     "C++/Core Dump.md",
-    "C++/Собеседование/A3/А3. Краткий ответ по вопросам ДЗ№3.md",
     "C++/Собеседование/A3/Valgrind.md",
     "C++/Собеседование/А1/А1. Краткий ответ по вопросам ДЗ№1.md",
     "C++/Собеседование/А1/Ключевые слова.md",
@@ -270,7 +242,6 @@
     "C++/Multithreading/0100 - Введение.md",
     "C++/Multithreading/0101 - Передача объектов в поток.md",
     "C++/Multithreading/0200 - Примитивы синхронизации.md",
-    "ывыв.md",
     "Диаграмма без названия.drawio.svg",
     "Pasted image 20261004161848.png",
     "C++/Собеседование/A3/Диаграмма без названия.drawio.svg",
