@@ -30,4 +30,6 @@
 
 ### Submessage #1: `INFO_TS` (12 байт)
 
+Далее идет само тело в формате TLV (Tag-Lenght-Value (https://habr.com/ru/articles/660045/))
+
 
