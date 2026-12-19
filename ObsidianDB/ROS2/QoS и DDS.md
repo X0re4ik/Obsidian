@@ -31,7 +31,7 @@
 Submessage стандартизированы и состоят из:
 * id - 
 * flag - 
-* octetsToNextHeader - 
+* octetsToNextHeader - смещение в байтах от конца текущего 4-ёх байтового заголовка до конца текущего `Submessage`
 
 
 ### Submessage #1: `INFO_TS` (12 байт)
