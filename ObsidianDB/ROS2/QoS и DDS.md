@@ -28,7 +28,11 @@
 ![[Untitled Diagram.jpg]]
 Рисунок 1. Графическое описание заголовка RTPS пакета
 
-Submessage стандартизированы и состоят из id
+Submessage стандартизированы и состоят из:
+* id - 
+* flag - 
+* octetsToNextHeader - 
+
 
 ### Submessage #1: `INFO_TS` (12 байт)
 
