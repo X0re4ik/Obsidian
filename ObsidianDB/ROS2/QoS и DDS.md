@@ -30,6 +30,6 @@
 
 ### Submessage #1: `INFO_TS` (12 байт)
 
-Далее идет само тело в формате TLV (Tag-Lenght-Value (https://habr.com/ru/articles/660045/))
-
+Далее идет само тело в формате TLV (Tag-Lenght-Value (https://habr.com/ru/articles/660045/)). Список параметров не стандартизирован, поэтому мы выделим часть наиболее значимых:
+`PID_METATRAFFIC_UNICAST_LOCATOR` - 
 
