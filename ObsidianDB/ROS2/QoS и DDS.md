@@ -18,6 +18,9 @@
 4) Subscriber - тот, кто читает
 5) QoS (Quality of Service) - набор правил общения между Publisher и Subscriber (детальней разбирается в теме TODO)
 
+Визульано представить работу DDS 
+
+![[dds_conceptual_6.png]]
 
 
 ## Порты и их расчёт в DDS
