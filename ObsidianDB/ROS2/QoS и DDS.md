@@ -109,10 +109,10 @@ DDS похож на kafka, есть публикатор и подписчик, 
 
 ### Особенность работы стека Linux
 
-Чтобы понять проблему достаточно выполнить команду sysctl net.core.rmem_default на Linux машине:
+Чтобы понять проблему достаточно выполнить команду `sysctl net.core.rmem_max net.core.rmem_default` на Linux машине:
 ```bash
-sysctl net.core.rmem_default
-
+sysctl net.core.rmem_max net.core.rmem_default
+net.core.rmem_max = 212992
 net.core.rmem_default = 212992
 ```
 
