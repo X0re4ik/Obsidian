@@ -99,7 +99,8 @@ DDS похож на kafka, есть публикатор и подписчик, 
 	* `TRANSIENT_LOCAL` - DataWriter хранит данные в HistoryCache и новому подписчику досылает эти данные.
 
 * `History` - глубина буфера `HistoryCache`
-	* 
+	* `KEEP_LAST` - кольцевой буффер на N сэмплов. При переполнении новый сэмпл перезаписывает старый
+	* `KEEP_ALL` - 
 
 * `Resource Limits`
 
