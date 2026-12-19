@@ -94,7 +94,9 @@ DDS похож на kafka, есть публикатор и подписчик, 
 | **`RELIABLE`**              | ✅ Да (с ретрансмитами) | ✅ Да          |
 | **`BEST_EFFORT`**           | ❌ **Нет**              | ✅ Да          |
 
-* `Durability`
+* `Durability` - живучесть данных для опоздавших
+	* `VOLATILE` - тот, кто успе
+
 * `History`
 * `Resource Limits`
 
