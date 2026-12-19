@@ -29,4 +29,5 @@
 ![[Untitled Diagram.jpg]]
 Рисунок 1. Графическое описание заголовка RTPS пакета
 
+### Submessage #1: `INFO_TS` (12 байт)
 
