@@ -31,5 +31,6 @@
 ### Submessage #1: `INFO_TS` (12 байт)
 
 Далее идет само тело в формате TLV (Tag-Lenght-Value (https://habr.com/ru/articles/660045/)). Список параметров не стандартизирован, поэтому мы выделим часть наиболее значимых:
-`PID_METATRAFFIC_UNICAST_LOCATOR` - 
+* `PID_METATRAFFIC_UNICAST_LOCATOR` - указывает IP адрес и порт для служебного трафика
+* `PID_DEFAULT_UNICAST_LOCATOR` - указывает IP адрес и порт для поль
 
