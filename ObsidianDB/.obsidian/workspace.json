@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ROS2/QoS и DDS.md",
+                "file": "Резюме.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "QoS и DDS"
+              "title": "Резюме"
             }
           }
         ]
@@ -201,6 +201,8 @@
   },
   "active": "2fed79d315d9446e",
   "lastOpenFiles": [
+    "ROS2/QoS и DDS.md",
+    "Резюме.md",
     "dds_conceptual_6.png",
     "generated-image(4).png",
     "ros2_practice_questions.md",
@@ -209,7 +211,6 @@
     "Untitled Diagram.jpg",
     "Pasted image 20261219115540.png",
     "ROS2/Untitled.md",
-    "ROS2/QoS и DDS.md",
     "sdsd.md",
     "C++/Выравнивание/Теория \"Выравнивание в C++\".md",
     "C++/Собеседование/A3/А3. Краткий ответ по вопросам ДЗ№3.md",
@@ -225,7 +226,6 @@
     "Pasted image 20261217160243.png",
     "Pasted image 20261217160238.png",
     "Pasted image 20261217155923.png",
-    "Pasted image 20261217155839.png",
     "C++/Core Dump.md",
     "C++/Собеседование/A3/Valgrind.md",
     "C++/Собеседование/А1/А1. Краткий ответ по вопросам ДЗ№1.md",
