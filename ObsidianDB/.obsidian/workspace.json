@@ -37,8 +37,7 @@
               "title": "sdsd"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -216,8 +215,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fa1d726b0fa332d6",
+  "active": "2fed79d315d9446e",
   "lastOpenFiles": [
+    "sdsd.md",
     "sdsdds.md",
     "Самопрезентация.md",
     "ывыв.md",
@@ -244,7 +244,6 @@
     "Untitled Diagram.jpg",
     "Pasted image 20261219115540.png",
     "ROS2/Untitled.md",
-    "sdsd.md",
     "C++/Собеседование/A3/А3. Краткий ответ по вопросам ДЗ№3.md",
     "C++/Собеседование/A3/vector.md",
     "C++/Собеседование/A2/А2. Краткий ответ по вопросам ДЗ№2.md",
