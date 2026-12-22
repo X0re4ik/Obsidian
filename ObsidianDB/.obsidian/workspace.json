@@ -4,57 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "4e00366632ff18db",
+        "id": "957de3349bac996f",
         "type": "tabs",
         "children": [
           {
-            "id": "2fed79d315d9446e",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "Базовая теория по работе санитайзеров TSan; LSan; TSan"
-            }
-          },
-          {
-            "id": "fa1d726b0fa332d6",
+            "id": "a3d3f2d3c60ec3d9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "wireshark/Untitled.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Untitled"
-            }
-          },
-          {
-            "id": "4aff79e475056544",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Разобрать/Благодарности.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "Благодарности"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -232,8 +195,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4aff79e475056544",
+  "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
     "wireshark/Untitled.md",
     "Разобрать/Благодарности.md",
     "Разобрать/ывыв.md",
@@ -246,7 +210,6 @@
     "ROS2/Untitled.md",
     "Разобрать",
     "wireshark",
-    "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
     "C++/Санитайзеры/Карточки Anki.md",
     "C++/Untitled/ref и reference_wrapper.md",
     "C++/Untitled",
