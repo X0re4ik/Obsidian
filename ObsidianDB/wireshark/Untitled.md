@@ -42,3 +42,7 @@ cat /proc/sys/net/ipv4/ip_local_port_range
 - Он также сигнализирует конец рукопожатия: после него стороны переходят на ключи для application data.[habr](https://habr.com/ru/companies/timeweb/articles/764260/)
 - Получатель должен проверить значение. При несовпадении он обрывает соединение с алертом decrypt_error.[protokols](https://www.protokols.ru/rfc8446/)
 
+$ newgrp wireshark
+xoore4ik@xoore4ik-911XWildHunterG2D:~$ wireshark
+
+
