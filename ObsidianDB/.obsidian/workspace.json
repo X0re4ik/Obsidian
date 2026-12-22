@@ -43,12 +43,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
+                "file": "C++/Санитайзеры/Карточки Anki.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Базовая теория по работе санитайзеров TSan; LSan; TSan"
+              "title": "Карточки Anki"
             }
           }
         ],
@@ -232,8 +232,9 @@
   },
   "active": "4aff79e475056544",
   "lastOpenFiles": [
-    "C++/Untitled/ref и reference_wrapper.md",
     "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
+    "C++/Санитайзеры/Карточки Anki.md",
+    "C++/Untitled/ref и reference_wrapper.md",
     "C++/Untitled",
     "sdsd.md",
     "sdsdds.md",
@@ -271,7 +272,6 @@
     "C++/Алокаторы памяти в C++.md",
     "Pasted image 20261217161342.png",
     "Pasted image 20261217160243.png",
-    "C++/Core Dump.md",
     "C++/Собеседование/A4/_tmp_1513575_0225ad7c",
     "C++/Собеседование/A4/_tmp_1481082_2c23af78",
     "C++/Собеседование/A4/_tmp_1450255_06dd398a",
