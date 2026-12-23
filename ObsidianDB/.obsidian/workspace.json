@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Untitled 1/dsddsd.md",
+                "file": "C++/Untitled 1/memcpy, memmove, strcpy, strncpy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "dsddsd"
+              "title": "memcpy, memmove, strcpy, strncpy"
             }
           }
         ]
@@ -202,7 +202,7 @@
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
     "Linux/ДЗ. Вопросы по Linux.md",
-    "C++/Untitled 1/dsddsd.md",
+    "C++/Untitled 1/memcpy, memmove, strcpy, strncpy.md",
     "C++/Untitled 1",
     "Linux/Общие основы Linux.md",
     "ROS2/Untitled.md",
