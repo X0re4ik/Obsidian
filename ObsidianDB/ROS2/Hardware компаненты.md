@@ -49,7 +49,10 @@ pluginlib_export_plugin_description_file(hardware_interface ksivi_motor_driver.x
 
 ###  Внутри кода зарагестрировать класс через инструмент `PLUGINLIB_EXPORT_CLASS`
 
-`PLUGINLIB_EXPORT_CLASS` - 
+```
+PLUGINLIB_EXPORT_CLASS(
+	ksivi_motor_driver::MecanumSystemHardware, hardware_interface::SystemInterface)
+```
 
 
 кладёт внутрь самой `.so`-библиотеки фабричную функцию `new MecanumSystemHardware()`. Если забыть этот макрос, загрузчик найдёт и XML, и `.so`, но при попытке создать объект упадёт с ошибкой, что класс не зарегистрирован в библиотеке.
