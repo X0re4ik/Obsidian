@@ -147,7 +147,7 @@ ControllerManager же конфигурируется через urdf файл, 
 
 Перед тем как обсудить настройку и создание HardwareComponent необходимо обсудить следующую делему: ControllerManager и ResourceManager скомпилированные библиотеки. Как зарегестрировать новый HardwareComponent в уже скомпилированном ResourceManager.
 
-Создатели ros_control решили эту проблему через shared библиотеку и .xmk 
+Создатели ros_control решили эту проблему через shared библиотеку и .xml файл.
 
 Для того, чтобы ros2_control узнал о компаненте необходимо выполнить 3 условия:
 * Создать и формить `<hardware>.xml` файл
