@@ -8,7 +8,7 @@
 
 ![[hero 1.jpeg]]
 
-Рисунок N. Таблица переходов в `LifecycleNode`
+*Рисунок 1. Таблица переходов в `LifecycleNode`*
 
 ---
 
@@ -121,100 +121,4 @@ int main(int argc, char ** argv)
 
 ![[22_109 1.jpg]]
 
-Рисунок N. Диаграмма взаимодействия компанентов в структуре ros_control
-
-Далее перейдём к деталям настройки и описанию всех необходимых файлов для каждого из компонентов.
-
-
-
-
-
-
-
-
-
-
-## URDF файл 
-Тег `<ros2_control>` внутри URDF это контракт между описанием робота и C++ плагином. Именно гон попадает в `on_init(const HardwareInfo& info)` нашего железяки, а парсит его ResorceMnagaer
-
-Пример:
-```xml
-<ros2_control name="KsiviMecanumBase" type="system">
-  <hardware>
-    <plugin>ksivi_motor_driver/MecanumSystemHardware</plugin>
-    <param name="can_interface">can0</param>
-    <param name="wheel_fl_id">0x201</param>
-    <param name="wheel_fr_id">0x202</param>
-    <param name="wheel_rl_id">0x203</param>
-    <param name="wheel_rr_id">0x204</param>
-  </hardware>
-
-  <joint name="front_left_wheel_joint">
-    <command_interface name="velocity"/>
-    <state_interface name="position"/>
-    <state_interface name="velocity"/>
-  </joint>
-
-  <joint name="front_right_wheel_joint">
-    <command_interface name="velocity"/>
-    <state_interface name="position"/>
-    <state_interface name="velocity"/>
-  </joint>
-
-  <joint name="rear_left_wheel_joint">
-    <command_interface name="velocity"/>
-    <state_interface name="position"/>
-    <state_interface name="velocity"/>
-  </joint>
-
-  <joint name="rear_right_wheel_joint">
-    <command_interface name="velocity"/>
-    <state_interface name="position"/>
-    <state_interface name="velocity"/>
-  </joint>
-</ros2_control>
-```
-
-Блок hardware описывает ключевые компаненты железа, напрмиер для can порта это могут быт can id, интефейс и т.д. Здесь же описан параметр plugin, который сообщает, что именно этот плаги рабоаетс с таким то набором содержимого.
-Блоки joint описывают основные элменты, котороым обращается железо. Здесь опредляется интерфесы, куда ситсема пишет данные и откуда читает 
-
-
-
-
-
-Последний элемент в цепочке: controllers.yaml
-
-В блоке controller_manager описываются контроллеры, которые обсудиживатся менеджером, общая частота обноаления, а также параметры конкретного контроллера.
-
-Пример
-```
-controller_manager:
-  ros__parameters:
-    update_rate: 50  # Гц: сколько раз в секунду вызываются read(), update(), write()
-
-    # Объявляем контроллеры (имя: тип плагина)
-    joint_state_broadcaster:
-      type: joint_state_broadcaster/JointStateBroadcaster
-
-    mecanum_drive_controller:
-      type: mecanum_drive_controller/MecanumDriveController
-
-# Параметры конкретного контроллера (ключ совпадает с именем выше)
-mecanum_drive_controller:
-  ros__parameters:
-    # Имена ОБЯЗАНЫ 1-в-1 совпадать с <joint> в URDF
-    front_left_wheel_command_joint_name: "front_left_wheel_joint"
-    front_right_wheel_command_joint_name: "front_right_wheel_joint"
-    rear_left_wheel_command_joint_name: "back_left_wheel_joint"
-    rear_right_wheel_command_joint_name: "back_right_wheel_joint"
-
-    kinematics:
-      wheels_radius: 0.05                  # радиус колеса, м
-      sum_of_robot_center_projection_on_X_Y_axis: 0.35  # lx + ly, м
-
-    reference_timeout: 0.5   # через сколько сек без /cmd_vel обнулить скорости
-    base_frame_id: "base_link"
-    odom_frame_id: "odom"
-    enable_odom_tf: true
-```
-
+*Рисунок 2. Диаграмма взаимодействия компанентов в структуре ros_control*
