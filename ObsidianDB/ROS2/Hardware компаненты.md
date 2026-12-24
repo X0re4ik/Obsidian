@@ -1,9 +1,9 @@
 
 
-### Описание файла
-
-
 #### `<hardware>.xml`
+
+Hardware - в коде наследник `hardware_interface::SystemInterface`, который в свою очередь наследуется от `rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface`,
+
 
 1) 
 ```xml
