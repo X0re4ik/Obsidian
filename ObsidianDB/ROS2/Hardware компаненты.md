@@ -34,7 +34,7 @@ Hardware - в коде наследник `hardware_interface::SystemInterface`,
 * `base_class_type="hardware_interface::SystemInterface"` - то, от кого мы унаследовались при создании нашего узла
 * `path="ksivi_motor_driver"` - это название нашего `.so` файла
 
-### Описать в CMakeLists.txt создание общей (`shared`/`.so`) библиотеки
+#### Описать в CMakeLists.txt создание общей (`shared`/`.so`) библиотеки
 
 TODO
 ```CMakeList.txt
@@ -47,7 +47,7 @@ add_library(${PROJECT_NAME} SHARED
 pluginlib_export_plugin_description_file(hardware_interface ksivi_motor_driver.xml)
 ```
 
-###  Внутри кода зарагестрировать класс через инструмент `PLUGINLIB_EXPORT_CLASS`
+####  Внутри кода зарагестрировать класс через инструмент `PLUGINLIB_EXPORT_CLASS`
 
 Ранее мы упоминули, что каждый компанент железки представляет является `shared` библиотекой, которую подгружает в себя `hardware_interface::ResourceManager`. Связка `<библиотека>.so + <библиотека>.xml` описание позоляет hardware_interface::ResourceManager понять, что перед ним за узел. 
 
@@ -66,7 +66,9 @@ PLUGINLIB_EXPORT_CLASS(
 Рисунок N. Карта загрузки драйверов объектом `ResourceManager`
 
 
+### Ресурс менеджер
 
+Ресурс менеджер в стандартных реализациях приложения не изменяется. Его логика стабильна и не олжна меняться. Он п
 
 
 Тег `<ros2_control>` внутри URDF это контракт между описанием робота и C++ плагином. Именно гон попадает в `on_init(const HardwareInfo& info)` нашего железяки, а парсит его ResorceMnagaer
