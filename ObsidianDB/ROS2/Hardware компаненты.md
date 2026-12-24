@@ -159,8 +159,9 @@ ControllerManager же конфигурируется через urdf файл, 
 * Внутри кода зарагестрировать класс через инструмент `PLUGINLIB_EXPORT_CLASS`
 Блок кода можно посмотреть здесь
 
+![[22_108.jpg]]
 
-
+Рисунок N. Подключение HardwareComponent к общему ResourceManager чере
 
 
 
