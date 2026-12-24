@@ -22,3 +22,5 @@
 * type="ksivi_motor_driver::MecanumSystemHardware" - реальное C++ имя, по нему загрузчик ищет фабрику внтури .so файла
 * name="ksivi_motor_driver/MecanumSystemHardware" - публичны строковый ключ в реестре `pluginlib`
 * base_class_type="hardware_interface::SystemInterface" - то, от кого мы унаследовались при создании нашего узла
+* path="ksivi_motor_driver" - это название нашего .so файла
+
