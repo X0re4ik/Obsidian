@@ -1,19 +1,15 @@
 
-
-
-
-
 # Архитектура `ros2_control`
 
-## `HardwareComponent` (`<hardware>.xml`)
+## `HardwareComponent`
 
-**`HardwareComponent`** — в коде наследник `hardware_interface::SystemInterface`, `ActuatorInterface` или `SensorInterface` (для многоосевого драйвера вроде `ksivi_motor_driver` — `SystemInterface`), которые в свою очередь наследуются от `rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface`.
+**`HardwareComponent`** — в коде наследник `hardware_interface::SystemInterface`, `ActuatorInterface` или `SensorInterface` , которые в свою очередь наследуются от `rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface`.
 
 Это связующее звено между железом и программным кодом. Именно здесь происходит открытие соединения с моторами, датчиками, сенсорами и т. д. Данный компонент представляет собой конечный автомат с методами, характерными для `LifecycleNode`: `on_configure`, `on_activate`, `on_deactivate` и соответствующими переходами.
 
 Таблица переходов между состояниями и список состояний представлены ниже:
 
-`hero.jpeg`
+Та
 
 ---
 
@@ -125,7 +121,7 @@ int main(int argc, char ** argv)
 - Над `ResourceManager` находится **`ControllerManager`**, задача которого — обеспечивать работу всех компонентов в едином цикле.
 
 Далее перейдём к деталям настройки и описанию всех необходимых файлов для каждого из компонентов.
-````
+
 
 
 
