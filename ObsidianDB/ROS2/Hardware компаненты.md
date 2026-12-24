@@ -1,61 +1,72 @@
 
 
-#### `<hardware>.xml`
-
-Hardware - в коде наследник `hardware_interface::SystemInterface`, который в свою очередь наследуется от `rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface`. СВязующее звено между железом и програмным кодом. Именно здесь происходит открытие соединения с моторами, датиками, сенсорами и т.д. Данный узел представляет из себя конечный автомат, с методами характерными для `LifecycleNode`: `on_configure`, `on_activate`, `on_deactivate` и соотвествующими переходми. Талица переходов между сосотяниями и список сотсояний представлен ниже:
-
-![[hero.jpeg]]
 
 
 
+# Архитектура `ros2_control`
 
-### Ресурс менеджер
+## `HardwareComponent` (`<hardware>.xml`)
 
-Ресурс менеджер в стандартных реализациях приложения не изменяется. Его логика стабильна и не олжна меняться. Он подгружает `.so` библиотеки, смотрит на соотсветсвующие `xml` файла.
+**`HardwareComponent`** — в коде наследник `hardware_interface::SystemInterface`, `ActuatorInterface` или `SensorInterface` (для многоосевого драйвера вроде `ksivi_motor_driver` — `SystemInterface`), которые в свою очередь наследуются от `rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface`.
 
-## Controller
+Это связующее звено между железом и программным кодом. Именно здесь происходит открытие соединения с моторами, датчиками, сенсорами и т. д. Данный компонент представляет собой конечный автомат с методами, характерными для `LifecycleNode`: `on_configure`, `on_activate`, `on_deactivate` и соответствующими переходами.
 
-Логика обновления данных. Контроллер представляет из себя "мозг" ситсемы, своеобразный миникомпьютер. Он принимает данные от топика, сохраняет их себе и производит их запись в блоки памяти, которые общие с `HardwareComponent`. Таким образом Controller и HardwareComponent общаются напрямую через общую память, а не через DDS Linux.
+Таблица переходов между состояниями и список состояний представлены ниже:
 
-Контроллер работает в двух сегментах - real-time и not-real-time. 
+`hero.jpeg`
 
-* Real-time сегмент - это сегмент, в котором запрещены какие либо динамические алокации памяти (никаких `std::string`, `std::vector` и прочее)
+---
 
-* Not-Real-Time сегмент - это сегмент, где разрешены все алокации, а системепозволено "лагать". Именно в этом сегменте происходит подписка на топики. Важное свойство Controll, он не является узлом в типичнм понимании ROS2, но внутри него есть объект узла (LifecycleNode), получить который можно при помощи `get_node()`
+## `ResourceManager`
 
-RT и non-RT могут общаться между собой, но только через `lock-free` структуры. В ROS реализованы `RealtimeBuffer` и `RealtimePublisher` для данных операций.
+`ResourceManager` в стандартных реализациях приложения не изменяется. Его логика стабильна и не должна меняться. Он подгружает `.so`-библиотеки (через `pluginlib`), читает соответствующие XML-файлы и владеет обёртками-указателями (`CommandInterface` / `StateInterface`), через которые контроллеры получают доступ к памяти `HardwareComponent`.
 
-Примечание:
-`Real Time` в контроллере только метод `update`, остальные методы `Not-Real-Time`.
+---
 
+## `Controller`
 
+Логика обновления данных. Контроллер представляет собой «мозг» системы, своеобразный мини-компьютер. Он принимает данные из топика, сохраняет их у себя и записывает вычисленные команды в общую с `HardwareComponent` память. Таким образом, `Controller` и `HardwareComponent` общаются напрямую через общую память, а не через DDS.
 
-### ControllerManagaer
+Контроллер работает в двух сегментах — **real-time (RT)** и **non-real-time (non-RT)**:
+- **Real-time сегмент** — сегмент, в котором запрещены новые динамические аллокации памяти (например, `push_back()` с расширением `std::vector`, `new`, `malloc`, создание `std::string`), а также блокирующие мьютексы и I/O. Сами `std::vector` / `std::string` использовать можно, если память под них выделена заранее (в `on_init()` / `on_configure()`).
+- **Non-real-time сегмент** — сегмент, где разрешены любые аллокации и блокировки, а системе позволено «лагать». Именно в этом сегменте происходит подписка на топики и работа с параметрами.
 
-Внутри одной ros_control может быть сотни контроллеров и тысячи датчиков, контроллеры управляют датчиками, а контроллерами упраавляет к `ControllerManagaer`.
+Важное свойство `Controller`: он **не является узлом** в типичном понимании ROS 2, но внутри него есть объект `LifecycleNode`, получить который можно с помощью `get_node()`.
 
-Именно эото компанент запускает цикл: `read -> update -> write`
+RT и non-RT могут общаться между собой, но только через **lock-free** структуры. В ROS 2 для этого реализованы `realtime_tools::RealtimeBuffer` и `realtime_tools::RealtimePublisher`.
 
+> **Примечание:** real-time в контроллере — только метод `update()`, остальные методы (`on_init`, `on_configure`, колбэки подписок и т. д.) выполняются в non-RT.
+
+---
+
+## `ControllerManager`
+
+Внутри одного `ros2_control_node` может быть множество контроллеров, приводов и датчиков: контроллеры **читают датчики** (`StateInterface`) и **управляют приводами** (`CommandInterface`), а самими контроллерами управляет `ControllerManager`.
+
+Именно этот компонент запускает цикл `read → update → write`:
+
+```cpp
+void read(const rclcpp::Time & time, const rclcpp::Duration & period)
+{
+  resource_manager_->read(time, period);   // вызывает read() у всех HardwareComponent
+}
+
+void update(const rclcpp::Time & time, const rclcpp::Duration & period)
+{
+  for (auto & controller : active_controllers_) {
+    controller->update(time, period);      // вызывает update() у всех активных контроллеров
+  }
+}
+
+void write(const rclcpp::Time & time, const rclcpp::Duration & period)
+{
+  resource_manager_->write(time, period);  // вызывает write() у всех HardwareComponent
+}
 ```
-  void read(const rclcpp::Time & time, const rclcpp::Duration & period)
-  {
-    resource_manager_->read(time, period);   // вызывает read() у всех HardwareComponent
-  }
-  void update(const rclcpp::Time & time, const rclcpp::Duration & period)
-  {
-    for (auto & controller : active_controllers_) {
-      controller->update(time, period);      // вызывает update() у всех активных контроллеров
-    }
-  }
-  void write(const rclcpp::Time & time, const rclcpp::Duration & period)
-  {
-    resource_manager_->write(time, period);  // вызывает write() у всех HardwareComponent
-  }
-```
 
-ControllerManagaer работает также в двух потоках: RT и non-RT. И именно ControllerManagaer запускает методы контрллеров в RT и non-RT. Примитивная реализация этой логики:
-```C++
+`ControllerManager` также работает в двух потоках: **RT** и **non-RT**. Именно он (через `ros2_control_node`) запускает методы контроллеров в RT и non-RT. Упрощённая реализация этой логики:
 
+```cpp
 int main(int argc, char ** argv)
 {
   rclcpp::init(argc, argv);
@@ -103,15 +114,20 @@ int main(int argc, char ** argv)
 }
 ```
 
+***
+
+## Верхнеуровневая структура `ros2_control`
+
+- Всё запускается в одном процессе (`ros2_control_node`) с **двумя потоками**: **RT** и **non-RT**.
+- В **RT-потоке** выполняются `read() → update() → write()`, поэтому **RT-методы** `HardwareComponent` (`read`, `write`) и `Controller` (`update`) должны быть **lock-free / non-blocking** (без ожидания мьютексов и новых аллокаций).
+- В **non-RT-потоке** происходит общение с внешним миром: подписки на топики, публикация данных и вызовы сервисов.
+- Над `Controller` и `HardwareComponent` находится **`ResourceManager`** — общий компонент, который контролирует и разделяет ресурсы (интерфейсы) между контроллерами и железом.
+- Над `ResourceManager` находится **`ControllerManager`**, задача которого — обеспечивать работу всех компонентов в едином цикле.
+
+Далее перейдём к деталям настройки и описанию всех необходимых файлов для каждого из компонентов.
+````
 
 
-Пройдемся верхнеуровнего по структуре ros_control. Запусакется все в двух потоках: RT поток и non-RT поток.
-RT потоке осуществлется read/update/write, поэтому весь **`HardwareComponent`** и **`Controller`** должны быть non-lock.
-non-RT поток осуществляет общение с внешним миром - подписки на топики, публикация полученных данных.
-Над Controller и HardwareComponent нходится **`ResourceManager`** - общий компанент, который контрлирует и разделяет ресурсы между Controller и HardwareComponent
-Над ResourceManager ControllerManagaer задаа которого обеспечить работу всех компанентов в цикле.
-
-Далее мы перейдем к деталям натсройки и описание всех необходимых файлов для каждого из крмпанентов.
 
 
 
