@@ -28,3 +28,7 @@ ros2_control - фраемворк, который разеляет аллгор�
 ```C++
 
 ```
+
+
+`ControllerManager`
+
