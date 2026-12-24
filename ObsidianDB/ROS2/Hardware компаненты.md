@@ -49,9 +49,17 @@ pluginlib_export_plugin_description_file(hardware_interface ksivi_motor_driver.x
 
 ###  Внутри кода зарагестрировать класс через инструмент `PLUGINLIB_EXPORT_CLASS`
 
-```
+Выглядит объявление так:
+```C++
 PLUGINLIB_EXPORT_CLASS(
-	ksivi_motor_driver::MecanumSystemHardware, hardware_interface::SystemInterface)
+	ksivi_motor_driver::MecanumSystemHardware,
+	hardware_interface::SystemInterface
+);
+```
+
+Внутри же происходит что-то подобное:
+```
+
 ```
 
 
