@@ -24,3 +24,12 @@
 * base_class_type="hardware_interface::SystemInterface" - то, от кого мы унаследовались при создании нашего узла
 * path="ksivi_motor_driver" - это название нашего .so файла
 
+```
+add_library(${PROJECT_NAME} SHARED
+  src/mecanum_system_hardware.cpp
+)
+
+# 5. Регистрируем XML-манифест в ament_index для pluginlib
+# Обязательно ДО вызова ament_package()!
+pluginlib_export_plugin_description_file(hardware_interface ksivi_motor_driver.xml)
+```
