@@ -91,4 +91,6 @@ PLUGINLIB_EXPORT_CLASS(...)
 
 
 
-Последний элемент в цепочке: 
+Последний элемент в цепочке: controllers.yaml
+
+В блоке controller_manager описываются контроллеры, которые 
