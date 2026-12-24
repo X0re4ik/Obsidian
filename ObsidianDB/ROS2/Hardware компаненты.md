@@ -161,7 +161,9 @@ ControllerManager же конфигурируется через urdf файл, 
 
 ![[22_108.jpg]]
 
-Рисунок N. Подключение HardwareComponent к общему ResourceManager чере
+Рисунок N. Подключение HardwareComponent к общему ResourceManager через xml файл и shared-библиотеку.
+
+
 
 
 
