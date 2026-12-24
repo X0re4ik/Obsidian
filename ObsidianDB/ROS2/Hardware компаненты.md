@@ -176,6 +176,8 @@ ControllerManager же конфигурируется через urdf файл, 
 
 
 
+
+
 Тег `<ros2_control>` внутри URDF это контракт между описанием робота и C++ плагином. Именно гон попадает в `on_init(const HardwareInfo& info)` нашего железяки, а парсит его ResorceMnagaer
 
 Пример:
