@@ -86,13 +86,4 @@ PLUGINLIB_EXPORT_CLASS(...)
 </ros2_control>
 ```
 
-|Тег в URDF|Поле в `info` внутри `on_init(info)`|Зачем нужен|
-|---|---|---|
-|`<ros2_control name="KsiviMecanumBase" type="system">`|`info.name`, `info.type`|Имя компонента в сервисах `CM` и тип (`system` → `SystemInterface`, `actuator` → `ActuatorInterface`, `sensor` → `SensorInterface`) control.ros+1|
-|`<plugin>ksivi_motor_driver/MecanumSystemHardware</plugin>`|`info.hardware_plugin_name`|Строка, по которой `pluginlib` ищет запись `name="..."` в твоём `ksivi_motor_driver.xml`|
-|`<param name="can_interface">can0</param>`|`info.hardware_parameters["can_interface"]`|Произвольные строковые параметры (всегда `std::string`, в C++ сам парсишь в `int`/`double` в `on_init()`)|
-|`<joint name="front_left_wheel_joint">`|`info.joints[0].name`|Имя сустава; должно совпадать с `<joint>` в основном URDF и с именами колёс в `controllers.yaml`|
-|`<command_interface name="velocity"/>`|`info.joints[0].command_interfaces`|Какие командные интерфейсы `ResourceManager` ожидает получить от твоего `export_command_interfaces()`|
-|`<state_interface name="velocity"/>`|`info.joints[0].state_interfaces`|Какие state-интерфейсы ожидаются от `export_state_interfaces()`|
-
-
+Блок hardware описывает ключевые компаненты железа, напрмиер для can порта это могут быт can id 
