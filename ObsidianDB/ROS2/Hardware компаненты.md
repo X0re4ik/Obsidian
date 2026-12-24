@@ -46,5 +46,7 @@ PLUGINLIB_EXPORT_CLASS(...)
 
 
 
-Тег `<ros2_control>` внутри URDF это контракт между описанием робота и C++ плагином.
+Тег `<ros2_control>` внутри URDF это контракт между описанием робота и C++ плагином. Именно гон попадает в `on_init(const HardwareInfo& info)` нашего железяки, а парсит его ResorceMnagaer
+
+
 
