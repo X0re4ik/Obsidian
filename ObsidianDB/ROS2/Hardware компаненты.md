@@ -94,8 +94,23 @@ RT и non-RT могут общаться между собой, но тольк�
 Именно эото компанент запускает цикл: `read -> update -> write`
 
 ```
-
+  void read(const rclcpp::Time & time, const rclcpp::Duration & period)
+  {
+    resource_manager_->read(time, period);   // вызывает read() у всех HardwareComponent
+  }
+  void update(const rclcpp::Time & time, const rclcpp::Duration & period)
+  {
+    for (auto & controller : active_controllers_) {
+      controller->update(time, period);      // вызывает update() у всех активных контроллеров
+    }
+  }
+  void write(const rclcpp::Time & time, const rclcpp::Duration & period)
+  {
+    resource_manager_->write(time, period);  // вызывает write() у всех HardwareComponent
+  }
 ```
+
+ControllerManagaer работает также в двух потоках: RT и non-RT
 
 
 
