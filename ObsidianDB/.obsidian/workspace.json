@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ROS2/Создание HardwareComponent.md",
+                "file": "ROS2/Создание и регистрация `HardwareComponent`.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Создание HardwareComponent"
+              "title": "Создание и регистрация `HardwareComponent`"
             }
           }
         ]
@@ -203,7 +203,7 @@
   "lastOpenFiles": [
     "ROS2/Архитектура ros2_control.md",
     "ROS2/Введение в ros2_control.md",
-    "ROS2/Создание HardwareComponent.md",
+    "ROS2/Создание и регистрация `HardwareComponent`.md",
     "22_108.jpg",
     "hero 1.jpeg",
     "22_109 1.jpg",
