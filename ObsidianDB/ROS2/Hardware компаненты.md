@@ -34,3 +34,7 @@ add_library(${PROJECT_NAME} SHARED
 pluginlib_export_plugin_description_file(hardware_interface ksivi_motor_driver.xml)
 ```
 
+```
+PLUGINLIB_EXPORT_CLASS(...)
+```
+
