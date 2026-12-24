@@ -143,6 +143,10 @@ int main(int argc, char ** argv)
 ControllerManager же конфигурируется через urdf файл, о котором мы поговорим далее.
 
 
+## HardwareComponent
+
+Перед тем как обсудить настройку и создание HardwareComponent необходимо обсудить следующую делему: ControllerManager и 
+
 Для того, чтобы ros2_control узнал о компаненте необходимо выполнить 3 условия:
 * Создать и формить `<hardware>.xml` файл
 * Описать в CMakeLists.txt создание общей (`shared`/`.so`) библиотеки
