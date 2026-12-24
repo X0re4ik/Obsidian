@@ -111,9 +111,56 @@ RT и non-RT могут общаться между собой, но тольк�
 ```
 
 ControllerManagaer работает также в двух потоках: RT и non-RT. И именно ControllerManagaer запускает методы контрллеров в RT и non-RT. Примитивная реализация этой логики:
+```C++
+
+int main(int argc, char ** argv)
+{
+  rclcpp::init(argc, argv);
+
+  // 1. Общий non-RT executor (для сервисов ControllerManager и колбэков всех контроллеров)
+  auto executor = std::make_shared<rclcpp::executors::MultiThreadedExecutor>();
+
+  // 2. Создаём единственный ControllerManager (он сам создаст ResourceManager,
+  //    распарсит URDF из параметра robot_description и загрузит .so железа)
+  auto cm = std::make_shared<controller_manager::ControllerManager>(
+    executor, "controller_manager");
+
+  // 3. Добавляем сам ControllerManager в executor
+  executor->add_node(cm);
+
+  // 4. Запускаем non-RT поток — он крутит сервисы и подписки (/cmd_vel и т. д.)
+  std::thread cm_thread([executor]() {
+    executor->spin();
+  });
+
+  // 5. Узнаём частоту RT-цикла из controllers.yaml (например, 50 Гц -> период 20 мс)
+  const int update_rate = cm->get_update_rate();
+  const auto period = rclcpp::Duration::from_nanoseconds(1e9 / update_rate);
+  auto next_iteration = std::chrono::steady_clock::now();
+
+  // 6. Главный RT-цикл (работает в основном потоке!)
+  while (rclcpp::ok())
+  {
+    auto now = cm->now();
+
+    cm->read(now, period);    // читает состояние со всех HardwareComponent
+    cm->update(now, period);  // вызывает update() у всех активных контроллеров
+    cm->write(now, period);   // отправляет команды во все HardwareComponent
+
+    // Ждём до следующего тика (например, ровно 20 мс от начала итерации)
+    next_iteration += std::chrono::nanoseconds(static_cast<int64_t>(1e9 / update_rate));
+    std::this_thread::sleep_until(next_iteration);
+  }
+
+  // 7. Аккуратное завершение
+  executor->cancel();
+  cm_thread.join();
+  rclcpp::shutdown();
+  return 0;
+}
 ```
 
-```
+
 
 
 
