@@ -24,7 +24,7 @@
 * base_class_type="hardware_interface::SystemInterface" - то, от кого мы унаследовались при создании нашего узла
 * path="ksivi_motor_driver" - это название нашего .so файла
 
-```
+```CMakeList.txt
 add_library(${PROJECT_NAME} SHARED
   src/mecanum_system_hardware.cpp
 )
@@ -33,3 +33,4 @@ add_library(${PROJECT_NAME} SHARED
 # Обязательно ДО вызова ament_package()!
 pluginlib_export_plugin_description_file(hardware_interface ksivi_motor_driver.xml)
 ```
+
