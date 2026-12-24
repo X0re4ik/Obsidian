@@ -93,4 +93,36 @@ PLUGINLIB_EXPORT_CLASS(...)
 
 Последний элемент в цепочке: controllers.yaml
 
-В блоке controller_manager описываются контроллеры, которые 
+В блоке controller_manager описываются контроллеры, которые обсудиживатся менеджером, общая частота обноаления, а также параметры конкретного контроллера.
+
+Пример
+```
+controller_manager:
+  ros__parameters:
+    update_rate: 50  # Гц: сколько раз в секунду вызываются read(), update(), write()
+
+    # Объявляем контроллеры (имя: тип плагина)
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    mecanum_drive_controller:
+      type: mecanum_drive_controller/MecanumDriveController
+
+# Параметры конкретного контроллера (ключ совпадает с именем выше)
+mecanum_drive_controller:
+  ros__parameters:
+    # Имена ОБЯЗАНЫ 1-в-1 совпадать с <joint> в URDF
+    front_left_wheel_command_joint_name: "front_left_wheel_joint"
+    front_right_wheel_command_joint_name: "front_right_wheel_joint"
+    rear_left_wheel_command_joint_name: "back_left_wheel_joint"
+    rear_right_wheel_command_joint_name: "back_right_wheel_joint"
+
+    kinematics:
+      wheels_radius: 0.05                  # радиус колеса, м
+      sum_of_robot_center_projection_on_X_Y_axis: 0.35  # lx + ly, м
+
+    reference_timeout: 0.5   # через сколько сек без /cmd_vel обнулить скорости
+    base_frame_id: "base_link"
+    odom_frame_id: "odom"
+    enable_odom_tf: true
+```
