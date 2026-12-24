@@ -164,7 +164,9 @@ int main(int argc, char ** argv)
 
 Пройдемся верхнеуровнего по структуре ros_control. Запусакется все в двух потоках: RT поток и non-RT поток.
 RT потоке осуществлется read/update/write, поэтому весь **`HardwareComponent`** и **`Controller`** должны быть non-lock.
-non-RT поток осуществляет общение с внешним миром - подписки
+non-RT поток осуществляет общение с внешним миром - подписки на топики, публикация полученных данных.
+Над Controller и HardwareComponent нходится **`ResourceManager`** - общий компанент, который контрлирует и разделяет ресурсы между Controller и HardwareComponent
+Над ResourceManager ControllerManagaer задаа
 
 
 
