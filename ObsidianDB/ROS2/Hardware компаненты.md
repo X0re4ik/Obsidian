@@ -2,7 +2,11 @@
 
 #### `<hardware>.xml`
 
-Hardware - в коде наследник `hardware_interface::SystemInterface`, который в свою очередь наследуется от `rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface`. СВязующее звено между железом и програмным кодом. Именно здесь происходит открытие соединения с моторами, датиками, сенсорами и т.д., то 
+Hardware - в коде наследник `hardware_interface::SystemInterface`, который в свою очередь наследуется от `rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface`. СВязующее звено между железом и програмным кодом. Именно здесь происходит открытие соединения с моторами, датиками, сенсорами и т.д.
+
+Для того, чтобы ros2_control узнал о компаненте необходимо выполнить 3 условия:
+* Создать и формить `<hardware>.xml` файл
+* Описать в
 
 1) 
 ```xml
