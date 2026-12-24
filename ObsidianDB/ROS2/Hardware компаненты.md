@@ -28,13 +28,15 @@ Hardware - в коде наследник `hardware_interface::SystemInterface`,
 </library>
 ```
 
-Данный файл лежит в корне проекта и представляет из себя xml описание нашего драйвера. На что важно обатить внимание:
-* type="ksivi_motor_driver::MecanumSystemHardware" - реальное C++ имя, по нему загрузчик ищет фабрику внтури .so файла
-* name="ksivi_motor_driver/MecanumSystemHardware" - публичны строковый ключ в реестре `pluginlib`
-* base_class_type="hardware_interface::SystemInterface" - то, от кого мы унаследовались при создании нашего узла
-* path="ksivi_motor_driver" - это название нашего .so файла
+На что важно обатить внимание:
+* `type="ksivi_motor_driver::MecanumSystemHardware"` - реальное C++ имя, по нему загрузчик ищет фабрику внтури `.so` файла
+* `name="ksivi_motor_driver/MecanumSystemHardware"` - публичны строковый ключ в реестре `pluginlib`
+* `base_class_type="hardware_interface::SystemInterface"` - то, от кого мы унаследовались при создании нашего узла
+* `path="ksivi_motor_driver"` - это название нашего `.so` файла
 
-2) 
+### Описать в CMakeLists.txt создание общей (`shared`/`.so`) библиотеки
+
+TODO
 ```CMakeList.txt
 add_library(${PROJECT_NAME} SHARED
   src/mecanum_system_hardware.cpp
@@ -45,10 +47,10 @@ add_library(${PROJECT_NAME} SHARED
 pluginlib_export_plugin_description_file(hardware_interface ksivi_motor_driver.xml)
 ```
 
-3) 
-```
-PLUGINLIB_EXPORT_CLASS(...)
-```
+###  Внутри кода зарагестрировать класс через инструмент `PLUGINLIB_EXPORT_CLASS`
+
+`PLUGINLIB_EXPORT_CLASS` - 
+
 
 кладёт внутрь самой `.so`-библиотеки фабричную функцию `new MecanumSystemHardware()`. Если забыть этот макрос, загрузчик найдёт и XML, и `.so`, но при попытке создать объект упадёт с ошибкой, что класс не зарегистрирован в библиотеке.
 
