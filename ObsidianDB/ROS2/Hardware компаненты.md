@@ -5,6 +5,7 @@
 
 #### `<hardware>.xml`
 
+1) 
 ```xml
 <?xml version="1.0"?>
 <library path="ksivi_motor_driver">
@@ -24,6 +25,7 @@
 * base_class_type="hardware_interface::SystemInterface" - то, от кого мы унаследовались при создании нашего узла
 * path="ksivi_motor_driver" - это название нашего .so файла
 
+2) 
 ```CMakeList.txt
 add_library(${PROJECT_NAME} SHARED
   src/mecanum_system_hardware.cpp
@@ -34,7 +36,11 @@ add_library(${PROJECT_NAME} SHARED
 pluginlib_export_plugin_description_file(hardware_interface ksivi_motor_driver.xml)
 ```
 
+3) 
 ```
 PLUGINLIB_EXPORT_CLASS(...)
 ```
+
+кладёт внутрь самой `.so`-библиотеки фабричную функцию `new MecanumSystemHardware()`. Если забыть этот макрос, загрузчик найдёт и XML, и `.so`, но при попытке создать объект упадёт с ошибкой, что класс не зарегистрирован в библиотеке.
+
 
