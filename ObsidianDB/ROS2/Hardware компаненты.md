@@ -166,7 +166,9 @@ int main(int argc, char ** argv)
 RT потоке осуществлется read/update/write, поэтому весь **`HardwareComponent`** и **`Controller`** должны быть non-lock.
 non-RT поток осуществляет общение с внешним миром - подписки на топики, публикация полученных данных.
 Над Controller и HardwareComponent нходится **`ResourceManager`** - общий компанент, который контрлирует и разделяет ресурсы между Controller и HardwareComponent
-Над ResourceManager ControllerManagaer задаа
+Над ResourceManager ControllerManagaer задаа которого обеспечить работу всех компанентов в цикле.
+
+Далее мы перейдем к деталям натсройки и описание всех необходимых файлов для каждого из крмпанентов.
 
 
 
