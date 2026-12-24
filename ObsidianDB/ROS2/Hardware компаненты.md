@@ -4,68 +4,9 @@
 
 Hardware - в коде наследник `hardware_interface::SystemInterface`, который в свою очередь наследуется от `rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface`. СВязующее звено между железом и програмным кодом. Именно здесь происходит открытие соединения с моторами, датиками, сенсорами и т.д. Данный узел представляет из себя конечный автомат, с методами характерными для `LifecycleNode`: `on_configure`, `on_activate`, `on_deactivate` и соотвествующими переходми. Талица переходов между сосотяниями и список сотсояний представлен ниже:
 
+![[hero.jpeg]]
 
 
-Для того, чтобы ros2_control узнал о компаненте необходимо выполнить 3 условия:
-* Создать и формить `<hardware>.xml` файл
-* Описать в CMakeLists.txt создание общей (`shared`/`.so`) библиотеки
-* Внутри кода зарагестрировать класс через инструмент `PLUGINLIB_EXPORT_CLASS`
-
-Разберем чуть поподробнее каждый из инструментов:
-
-### Создать и формить `<hardware>.xml` файл
-
-Файл оформляется в корне проекта. Посмотрим на его соедержимое:
-
-```xml
-<?xml version="1.0"?>
-<library path="ksivi_motor_driver">
-  <class name="ksivi_motor_driver/MecanumSystemHardware"
-         type="ksivi_motor_driver::MecanumSystemHardware"
-         base_class_type="hardware_interface::SystemInterface">
-    <description>
-      Четырёхколёсный mecanum SystemInterface для KSIVI.
-    </description>
-  </class>
-</library>
-```
-
-На что важно обатить внимание:
-* `type="ksivi_motor_driver::MecanumSystemHardware"` - реальное C++ имя, по нему загрузчик ищет фабрику внтури `.so` файла
-* `name="ksivi_motor_driver/MecanumSystemHardware"` - публичны строковый ключ в реестре `pluginlib`
-* `base_class_type="hardware_interface::SystemInterface"` - то, от кого мы унаследовались при создании нашего узла
-* `path="ksivi_motor_driver"` - это название нашего `.so` файла
-
-#### Описать в CMakeLists.txt создание общей (`shared`/`.so`) библиотеки
-
-TODO
-```CMakeList.txt
-add_library(${PROJECT_NAME} SHARED
-  src/mecanum_system_hardware.cpp
-)
-
-# 5. Регистрируем XML-манифест в ament_index для pluginlib
-# Обязательно ДО вызова ament_package()!
-pluginlib_export_plugin_description_file(hardware_interface ksivi_motor_driver.xml)
-```
-
-####  Внутри кода зарагестрировать класс через инструмент `PLUGINLIB_EXPORT_CLASS`
-
-Ранее мы упоминули, что каждый компанент железки представляет является `shared` библиотекой, которую подгружает в себя `hardware_interface::ResourceManager`. Связка `<библиотека>.so + <библиотека>.xml` описание позоляет hardware_interface::ResourceManager понять, что перед ним за узел. 
-
-Выглядит объявление так:
-```C++
-PLUGINLIB_EXPORT_CLASS(
-	ksivi_motor_driver::MecanumSystemHardware,
-	hardware_interface::SystemInterface
-);
-```
-
-Разбор работы этого загрузчика выходит за рамки данного разбора. Данная конструкция необходима для того, чтобы загрузчик `dlopen` внутри `ResourceManager` смог загрузить нашу библиотеку.
-
-
-![[22_1.jpg]]
-Рисунок N. Карта загрузки драйверов объектом `ResourceManager`
 
 
 ### Ресурс менеджер
@@ -171,6 +112,86 @@ non-RT поток осуществляет общение с внешним ми
 Над ResourceManager ControllerManagaer задаа которого обеспечить работу всех компанентов в цикле.
 
 Далее мы перейдем к деталям натсройки и описание всех необходимых файлов для каждого из крмпанентов.
+
+
+
+
+
+
+
+
+
+Для того, чтобы ros2_control узнал о компаненте необходимо выполнить 3 условия:
+* Создать и формить `<hardware>.xml` файл
+* Описать в CMakeLists.txt создание общей (`shared`/`.so`) библиотеки
+* Внутри кода зарагестрировать класс через инструмент `PLUGINLIB_EXPORT_CLASS`
+
+Разберем чуть поподробнее каждый из инструментов:
+
+### Создать и формить `<hardware>.xml` файл
+
+Файл оформляется в корне проекта. Посмотрим на его соедержимое:
+
+```xml
+<?xml version="1.0"?>
+<library path="ksivi_motor_driver">
+  <class name="ksivi_motor_driver/MecanumSystemHardware"
+         type="ksivi_motor_driver::MecanumSystemHardware"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Четырёхколёсный mecanum SystemInterface для KSIVI.
+    </description>
+  </class>
+</library>
+```
+
+На что важно обатить внимание:
+* `type="ksivi_motor_driver::MecanumSystemHardware"` - реальное C++ имя, по нему загрузчик ищет фабрику внтури `.so` файла
+* `name="ksivi_motor_driver/MecanumSystemHardware"` - публичны строковый ключ в реестре `pluginlib`
+* `base_class_type="hardware_interface::SystemInterface"` - то, от кого мы унаследовались при создании нашего узла
+* `path="ksivi_motor_driver"` - это название нашего `.so` файла
+
+#### Описать в CMakeLists.txt создание общей (`shared`/`.so`) библиотеки
+
+TODO
+```CMakeList.txt
+add_library(${PROJECT_NAME} SHARED
+  src/mecanum_system_hardware.cpp
+)
+
+# 5. Регистрируем XML-манифест в ament_index для pluginlib
+# Обязательно ДО вызова ament_package()!
+pluginlib_export_plugin_description_file(hardware_interface ksivi_motor_driver.xml)
+```
+
+####  Внутри кода зарагестрировать класс через инструмент `PLUGINLIB_EXPORT_CLASS`
+
+Ранее мы упоминули, что каждый компанент железки представляет является `shared` библиотекой, которую подгружает в себя `hardware_interface::ResourceManager`. Связка `<библиотека>.so + <библиотека>.xml` описание позоляет hardware_interface::ResourceManager понять, что перед ним за узел. 
+
+Выглядит объявление так:
+```C++
+PLUGINLIB_EXPORT_CLASS(
+	ksivi_motor_driver::MecanumSystemHardware,
+	hardware_interface::SystemInterface
+);
+```
+
+Разбор работы этого загрузчика выходит за рамки данного разбора. Данная конструкция необходима для того, чтобы загрузчик `dlopen` внутри `ResourceManager` смог загрузить нашу библиотеку.
+
+
+![[22_1.jpg]]
+Рисунок N. Карта загрузки драйверов объектом `ResourceManager`
+
+
+
+
+
+
+
+
+
+
+
 
 
 
