@@ -70,4 +70,4 @@ B& pb1 = dynamic_cast<B&>(pa); // throw std::bad_cast
 
 ## reinterpret_cast
 
-**strict aliasing** - 
+**strict aliasing** - это правило, которое говорит: компилятор вправе считать, что указатели (или ссылки) разных типов не указывают на одну и ту же память. 
