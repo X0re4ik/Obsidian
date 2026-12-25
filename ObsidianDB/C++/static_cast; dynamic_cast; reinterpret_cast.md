@@ -70,3 +70,4 @@ B& pb1 = dynamic_cast<B&>(pa); // throw std::bad_cast
 
 ## reinterpret_cast
 
+**strict aliasing** - 
