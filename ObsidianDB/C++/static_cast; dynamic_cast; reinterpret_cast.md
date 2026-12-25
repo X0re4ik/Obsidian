@@ -16,4 +16,5 @@ static_cast скомпилируется если компилятору изв�
 Base* b = new Base();
 Derived* d = static_cast<Derived*>(b); // UB
 ```
-* Неекоркн
+* Некоректное привидение объекта `void*` к типу - UB
+
