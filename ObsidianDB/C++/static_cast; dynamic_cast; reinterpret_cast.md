@@ -7,5 +7,6 @@ static_cast скомпилируется если компилятору изв�
 * upcast/downcast указателей -> `Derived* -> Base*` и `Base* -> Derived*`
 * upcast/downcast ссылок -> `Derived& -> Base&` и `Base& -> Derived&`
 * enum -> целочисленные типы
+* `void* -> <T>*`
 
 Отметим важную особенность, static_cast не кидает исключений (`std::bad_cast`), потому что работает исключительно на уровне компиляции.
