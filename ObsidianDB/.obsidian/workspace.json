@@ -15,7 +15,10 @@
               "state": {
                 "file": "C++/static_cast; dynamic_cast; reinterpret_cast.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "static_cast; dynamic_cast; reinterpret_cast"
