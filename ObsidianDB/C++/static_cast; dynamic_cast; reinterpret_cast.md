@@ -37,4 +37,29 @@ Derived2* d2 = new Derived2();
 dynamic_cast<void*>(d1) == dynamic_cast<void*>(d2); // true
 ```
 * Умеет выполнять crosscast
-Главная особенность dynamic_cast - его работа с `RTTI`, он прове
+Главная особенность dynamic_cast - его работа с `RTTI`, он проверяет через `vtable` тип объекта и смотрит, сможет ли он произвести кастование
+
+```C++
+struct A {
+    virtual ~A() = default;
+    int a = 1;
+};
+struct B {
+    virtual ~B() = default;
+    int b = 2;
+};
+struct C : A, B {
+    int c = 3;
+};
+
+// 
+C obj;
+A* pa = &obj;
+// 1. Crosscast через dynamic_cast
+B* pb1 = dynamic_cast<B*>(pa); // ОК
+
+
+
+B* pb1 = dynamic_cast<B*>(pa);
+B* pb1 = dynamic_cast<B*>(pa);
+```
