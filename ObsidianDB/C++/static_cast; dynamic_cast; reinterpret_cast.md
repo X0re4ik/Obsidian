@@ -25,4 +25,10 @@ Derived* d = static_cast<Derived*>(b); // UB
 dynamic_cast работает только с полиморфными объектами (то есть имеющие хотя бы один virtual метод и общее наследование).
 
 dynamic_cast умеет:
-* Выполнять в runtime downcast и upcast:
+* upcast/downcast указателей -> `Derived* -> Base*` и `Base* -> Derived*`
+* upcast/downcast ссылок -> `Derived& -> Base&` и `Base& -> Derived&`
+* приводить тип к `<void*>`
+Это специальная фишка данного метода кастования, которая позволяет сравнивать общую базу двух объектов
+```C++
+Base* b = new
+```
