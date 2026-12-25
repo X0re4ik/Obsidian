@@ -30,5 +30,10 @@ dynamic_cast умеет:
 * приводить тип к `<void*>`
 Это специальная фишка данного метода кастования, которая позволяет сравнивать общую базу двух объектов
 ```C++
-Base* b = new
+Base* b = new Base();
+Derived1* d1 = new Derived1();
+Derived2* d2 = new Derived2();
+
+dynamic_cast<void*>(d1) == dynamic_cast<void*>(d2); // true
 ```
+* 
