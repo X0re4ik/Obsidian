@@ -111,4 +111,14 @@ int val = pb->b; // прочитает A::a (1) вместо B::b (2)
 
 После `reinterpret_cast<B*>(&obj)` адресс остался тем же: `0x1000` и при выполнении `pb->b` мы получим значение объекта `a`.
 
-Отправляем 
+Пример корректного использования reinterpret_cast
+
+```C++
+struct Packet { uint32_t id; uint16_t len; };
+Packet pkt{1, 64};
+
+// Разрешено исключением из strict aliasing (char*, unsigned char*, std::byte*)
+const auto* raw = reinterpret_cast<const char*>(&pkt);
+// send(sock, raw, sizeof(pkt), 0);
+```
+
