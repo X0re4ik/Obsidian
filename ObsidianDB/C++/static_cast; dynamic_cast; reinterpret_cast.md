@@ -22,4 +22,7 @@ Derived* d = static_cast<Derived*>(b); // UB
 
 ## dynamic_cast
 
-dynamic_cast работает только с полиморфными объектами (то есть имеющие хотя бы один virtual )
+dynamic_cast работает только с полиморфными объектами (то есть имеющие хотя бы один virtual метод и общее наследование).
+
+dynamic_cast умеет:
+* Выполнять в runtime downcast и upcast:
