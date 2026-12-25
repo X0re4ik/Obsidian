@@ -52,14 +52,19 @@ struct C : A, B {
     int c = 3;
 };
 
-// 
+// Пример 1
 C obj;
 A* pa = &obj;
-// 1. Crosscast через dynamic_cast
 B* pb1 = dynamic_cast<B*>(pa); // ОК
 
+// Пример 1
+A obj;
+A* pa = &obj;
+B* pb1 = dynamic_cast<B*>(pa); // nullptr
 
-
-B* pb1 = dynamic_cast<B*>(pa);
-B* pb1 = dynamic_cast<B*>(pa);
+// Пример 1
+A obj;
+A& pa = obj;
+B& pb1 = dynamic_cast<B&>(pa); // throw std::bad_cast
 ```
+
