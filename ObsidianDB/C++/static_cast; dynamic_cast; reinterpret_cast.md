@@ -36,4 +36,5 @@ Derived2* d2 = new Derived2();
 
 dynamic_cast<void*>(d1) == dynamic_cast<void*>(d2); // true
 ```
-* Умеет выполнять crosscast:
+* Умеет выполнять crosscast
+Главная особенность dynamic_cast - его работа с `RTTI`, он прове
