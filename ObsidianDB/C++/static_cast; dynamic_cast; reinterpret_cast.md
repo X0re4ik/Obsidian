@@ -18,3 +18,7 @@ Derived* d = static_cast<Derived*>(b); // UB
 ```
 * Некоректное привидение объекта `void*` к типу - UB
 
+
+
+## dynamic_cast
+
