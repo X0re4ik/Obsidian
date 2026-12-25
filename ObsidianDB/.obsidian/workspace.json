@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ROS2/Архитектура ros2_control.md",
+                "file": "C++/Собеседование/A4/А4. Краткий ответ по вопросам ДЗ№4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Архитектура ros2_control"
+              "title": "А4. Краткий ответ по вопросам ДЗ№4"
             }
           }
         ]
@@ -201,8 +201,9 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
-    "ROS2/Создание и регистрация `HardwareComponent`.md",
     "ROS2/QoS и DDS.md",
+    "ROS2/Untitled.md",
+    "ROS2/Создание и регистрация `HardwareComponent`.md",
     "ROS2/Архитектура ros2_control.md",
     "ROS2/Введение в ros2_control.md",
     "22_108.jpg",
@@ -212,7 +213,6 @@
     "22_100 1.jpg",
     "22_100.jpg",
     "hero.jpeg",
-    "ROS2/Untitled.md",
     "22_1.jpg",
     "C++/Untitled 1/memcpy, memmove, strcpy, strncpy.md",
     "Linux/ДЗ. Вопросы по Linux.md",
