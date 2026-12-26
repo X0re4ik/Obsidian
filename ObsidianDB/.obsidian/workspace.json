@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Повторения/Сегодня.md",
+                "file": "Дневник/2026-12-26.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Сегодня"
+              "title": "2026-12-26"
             }
           }
         ]
@@ -202,17 +202,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c6d59203d42c7a4a",
+  "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
     "Повторения/Дневник.md",
+    "Дневник/2026-12-25.md",
+    "Повторения/Сегодня.md",
     "Повторения/Инструкция.md",
     "C++/Сокеты и все, что необходимо знать для того, чтобы создать соединение.md",
     "C++/static_cast; dynamic_cast; reinterpret_cast.md",
-    "Повторения/Сегодня.md",
     "Повторения/Шаблоны/Дневник.md",
     "Обучение/Повторение/cpp-casts/2026-12-26.md",
     "Обучение/Повторение/README.md",
-    "Дневник/2026-12-25.md",
     "Обучение/Повторение/cpp-casts/README.md",
     "Обучение/Повторение/cpp-casts",
     "Обучение/Повторение",
