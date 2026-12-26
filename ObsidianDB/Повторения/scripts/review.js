@@ -1,4 +1,4 @@
-const DAY_MS = 24 * 60 * 60 * 1000;
+const INTERVALS = [1, 3, 7, 14, 30, 60, 120, 240, 365];
 const DAILY_FOLDER = "Дневник";
 const DAILY_TEMPLATE = "Повторения/Шаблоны/Дневник.md";
 
@@ -9,18 +9,25 @@ const RATINGS = {
   "Легко": { key: "easy", label: "легко" },
 };
 
-function nextInterval(rating, previous) {
+function nextSchedule(rating, currentStage) {
+  const lastStage = INTERVALS.length;
+  const stage = Math.min(lastStage, Math.max(0, currentStage));
+
   switch (rating) {
     case "forgot":
-      return 1;
-    case "hard":
-      return previous < 2 ? 2 : Math.round(previous * 1.5);
-    case "good":
-      if (previous < 1) return 1;
-      if (previous < 3) return 3;
-      return Math.round(previous * 2);
-    case "easy":
-      return previous < 1 ? 3 : Math.round(previous * 2.5);
+      return { stage: 0, interval: INTERVALS[0] };
+    case "hard": {
+      const nextStage = Math.max(1, stage);
+      return { stage: nextStage, interval: INTERVALS[nextStage - 1] };
+    }
+    case "good": {
+      const nextStage = Math.min(lastStage, stage + 1);
+      return { stage: nextStage, interval: INTERVALS[nextStage - 1] };
+    }
+    case "easy": {
+      const nextStage = Math.min(lastStage, stage + 2);
+      return { stage: nextStage, interval: INTERVALS[nextStage - 1] };
+    }
     default:
       throw new Error(`Неизвестная оценка: ${rating}`);
   }
@@ -99,8 +106,8 @@ module.exports = async (params) => {
     if (!selected) return;
 
     const rating = RATINGS[selected];
-    const previous = Math.max(0, Number(frontmatter.sr_interval) || 0);
-    const interval = Math.min(365, nextInterval(rating.key, previous));
+    const previousStage = Math.max(0, Number(frontmatter.sr_stage) || 0);
+    const { stage, interval } = nextSchedule(rating.key, previousStage);
     const now = new Date();
     const today = formatDate(now);
     const due = formatDate(addDays(now, interval));

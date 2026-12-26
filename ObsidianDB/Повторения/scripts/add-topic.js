@@ -24,6 +24,7 @@ module.exports = async ({ app }) => {
       properties.sr_due = today;
       properties.sr_last = null;
       properties.sr_interval = 0;
+      properties.sr_stage = 0;
       properties.sr_reps = 0;
       properties.sr_lapses = 0;
       properties.sr_status = "learning";
