@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Повторения/Сегодня.md",
+                "file": "C++/static_cast; dynamic_cast; reinterpret_cast.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Сегодня"
+              "title": "static_cast; dynamic_cast; reinterpret_cast"
             }
           }
         ]
@@ -204,13 +204,13 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "Повторения/Сегодня.md",
     "Повторения/Инструкция.md",
     "Повторения/Шаблоны/Дневник.md",
     "C++/static_cast; dynamic_cast; reinterpret_cast.md",
     "Повторения/Шаблоны",
     "Повторения/scripts/review.js",
     "Повторения/scripts/add-topic.js",
-    "Повторения/Сегодня.md",
     "Повторения/scripts",
     "Повторения",
     "ROS2/QoS и DDS.md",
