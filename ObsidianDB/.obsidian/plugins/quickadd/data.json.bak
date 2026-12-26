@@ -1,5 +1,46 @@
 {
-  "choices": [],
+  "choices": [
+    {
+      "id": "d7e78c95-9733-45ce-a6ea-b5306c160001",
+      "name": "Оценить повторение",
+      "type": "Macro",
+      "command": true,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Оценить повторение",
+        "id": "d7e78c95-9733-45ce-a6ea-b5306c160002",
+        "commands": [
+          {
+            "name": "Оценить повторение",
+            "type": "UserScript",
+            "id": "d7e78c95-9733-45ce-a6ea-b5306c160003",
+            "path": "Повторения/scripts/review.js",
+            "settings": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "d7e78c95-9733-45ce-a6ea-b5306c160004",
+      "name": "Добавить тему в повторения",
+      "type": "Macro",
+      "command": true,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Добавить тему в повторения",
+        "id": "d7e78c95-9733-45ce-a6ea-b5306c160005",
+        "commands": [
+          {
+            "name": "Добавить тему в повторения",
+            "type": "UserScript",
+            "id": "d7e78c95-9733-45ce-a6ea-b5306c160006",
+            "path": "Повторения/scripts/add-topic.js",
+            "settings": {}
+          }
+        ]
+      }
+    }
+  ],
   "inputPrompt": "single-line",
   "persistInputPromptDrafts": true,
   "useSelectionAsCaptureValue": true,

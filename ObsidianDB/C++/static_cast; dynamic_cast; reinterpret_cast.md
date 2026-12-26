@@ -1,3 +1,11 @@
+---
+sr_due: 2026-12-26
+sr_last: null
+sr_interval: 0
+sr_reps: 0
+sr_lapses: 0
+sr_status: learning
+---
 
 ## static_cast
 
