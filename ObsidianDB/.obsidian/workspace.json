@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/static_cast; dynamic_cast; reinterpret_cast.md",
+                "file": "Обучение/Повторение/cpp-casts/2026-12-26.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "static_cast; dynamic_cast; reinterpret_cast"
+              "title": "2026-12-26"
             }
           }
         ]
@@ -204,11 +204,12 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
-    "Дневник/2026-12-25.md",
+    "Обучение/Повторение/README.md",
     "Обучение/Повторение/cpp-casts/2026-12-26.md",
+    "C++/static_cast; dynamic_cast; reinterpret_cast.md",
+    "Дневник/2026-12-25.md",
     "Обучение/Повторение/cpp-casts/README.md",
     "Обучение/Повторение/cpp-casts",
-    "Обучение/Повторение/README.md",
     "Обучение/Повторение",
     "Обучение",
     "Дневник/2026-12-26.md",
@@ -216,7 +217,6 @@
     "Повторения/Сегодня.md",
     "Повторения/Инструкция.md",
     "Повторения/Шаблоны/Дневник.md",
-    "C++/static_cast; dynamic_cast; reinterpret_cast.md",
     "Повторения/Шаблоны",
     "Повторения/scripts/review.js",
     "Повторения/scripts/add-topic.js",
