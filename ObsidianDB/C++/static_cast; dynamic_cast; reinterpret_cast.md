@@ -1,9 +1,9 @@
 ---
-sr_due: 2026-12-27
+sr_due: 2026-12-29
 sr_last: 2026-12-26
-sr_interval: 1
-sr_stage: 1
-sr_reps: 1
+sr_interval: 3
+sr_stage: 2
+sr_reps: 2
 sr_lapses: 0
 sr_status: review
 ---
