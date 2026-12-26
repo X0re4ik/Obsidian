@@ -117,6 +117,7 @@ module.exports = async (params) => {
       properties.sr_due = due;
       properties.sr_last = today;
       properties.sr_interval = interval;
+      properties.sr_stage = stage;
       properties.sr_reps = Math.max(0, Number(frontmatter.sr_reps) || 0) + 1;
       properties.sr_lapses = previousLapses + (rating.key === "forgot" ? 1 : 0);
       properties.sr_status = "review";
