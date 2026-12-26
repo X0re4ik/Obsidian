@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ROS2/QoS и DDS.md",
+                "file": "C++/static_cast; dynamic_cast; reinterpret_cast.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "QoS и DDS"
+              "title": "static_cast; dynamic_cast; reinterpret_cast"
             }
           }
         ]
@@ -202,8 +202,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "88283cefa598f31f",
+  "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "ROS2/QoS и DDS.md",
     "C++/static_cast; dynamic_cast; reinterpret_cast.md",
     "22_107.jpg",
     "C++/Собеседование/A2/Методы класса/Что такое конструктор копирования? Когда компилятор генерирует его неявно?.md",
@@ -224,7 +225,6 @@
     "C++/Собеседование/A2/Как устроен и работает move.md",
     "C++/Собеседование/A2/Как устроен и работает forward.md",
     "C++/Собеседование/A4/А4. Краткий ответ по вопросам ДЗ№4.md",
-    "ROS2/QoS и DDS.md",
     "ROS2/Untitled.md",
     "ROS2/Создание и регистрация `HardwareComponent`.md",
     "ROS2/Архитектура ros2_control.md",
