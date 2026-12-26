@@ -2,5 +2,7 @@
   "cmenu-plugin",
   "table-editor-obsidian",
   "mermaid-tools",
-  "obsidian-git"
+  "obsidian-git",
+  "dataview",
+  "quickadd"
 ]
