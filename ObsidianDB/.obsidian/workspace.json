@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/static_cast; dynamic_cast; reinterpret_cast.md",
+                "file": "C++/Сокеты и все, что необходимо знать для того, чтобы создать соединение.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "static_cast; dynamic_cast; reinterpret_cast"
+              "title": "Сокеты и все, что необходимо знать для того, чтобы создать соединение"
             }
           }
         ]
@@ -204,13 +204,13 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "C++/static_cast; dynamic_cast; reinterpret_cast.md",
     "Повторения/Сегодня.md",
     "Повторения/Шаблоны/Дневник.md",
     "Повторения/Инструкция.md",
     "C++/Сокеты и все, что необходимо знать для того, чтобы создать соединение.md",
     "Обучение/Повторение/cpp-casts/2026-12-26.md",
     "Обучение/Повторение/README.md",
-    "C++/static_cast; dynamic_cast; reinterpret_cast.md",
     "Дневник/2026-12-25.md",
     "Обучение/Повторение/cpp-casts/README.md",
     "Обучение/Повторение/cpp-casts",
