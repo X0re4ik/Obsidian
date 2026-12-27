@@ -5,4 +5,6 @@ URDF (Unified Robot Description Format) - это xml формат для опи�
 
 ## link
 
-link - жестко тело, 
+link - жестко тело, звено манипулятора, колесо схват. 
+Свойства:
+* 
