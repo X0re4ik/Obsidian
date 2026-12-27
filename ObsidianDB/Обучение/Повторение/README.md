@@ -5,6 +5,7 @@
 ## Темы
 
 - [[Обучение/Повторение/cpp-casts/README|C++ casts]] — `static_cast`, `dynamic_cast`, `reinterpret_cast`.
+- [[Обучение/Повторение/linux-tcp-sockets/README|Linux TCP sockets]] — создание TCP-соединения, `send`/`recv`, неблокирующий ввод-вывод.
 
 ## Принцип
 
