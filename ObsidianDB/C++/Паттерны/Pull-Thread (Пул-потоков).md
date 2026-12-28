@@ -23,8 +23,9 @@ Enqueue добавляет новую задачу в очередь
 
 
 Эталонная реализация
-```c[[]]
+```cpp
 class ThreadPull {
+
  public:
   explicit ThreadPull(std::size_t count) {
     threads_.reserve(count);
