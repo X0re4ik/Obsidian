@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ROS2/Untitled.md",
+                "file": "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Конструкторы перемещения и копирования. Правило 0-3-5"
             }
           }
         ]
@@ -202,12 +202,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "88283cefa598f31f",
+  "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "ROS2/Untitled.md",
+    "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
     "ROS2/Архитектура ros2_control.md",
     "ROS2/Создание и регистрация `HardwareComponent`.md",
     "ROS2/Структура URDF файла.md",
-    "ROS2/Untitled.md",
     "ROS2/QoS и DDS.md",
     "wireshark/Untitled.md",
     "22_1.jpg",
@@ -242,7 +243,6 @@
     "C++/Собеседование/A2/Методы класса/Зачем используется ключевое слово explicit?.md",
     "C++/Собеседование/A2/Методы класса/Member initializer list.md",
     "C++/Собеседование/A2/А2. Краткий ответ по вопросам ДЗ№2.md",
-    "C++/Собеседование/A2/Виртуализация и контейнеризация.md",
     "22_108.jpg",
     "hero 1.jpeg",
     "22_109 1.jpg",
