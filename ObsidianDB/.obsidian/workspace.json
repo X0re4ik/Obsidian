@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
+                "file": "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Конструкторы перемещения и копирования. Правило 0-3-5"
+              "title": "Базовая теория по работе санитайзеров TSan; LSan; TSan"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "static_cast",
+                "query": "ASAN",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -66,7 +66,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Search"
+              "title": "Поиск"
             }
           },
           {
@@ -79,7 +79,8 @@
               "title": "Закладки"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -204,8 +205,8 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
-    "ROS2/Untitled.md",
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
+    "ROS2/Untitled.md",
     "ROS2/Архитектура ros2_control.md",
     "ROS2/Создание и регистрация `HardwareComponent`.md",
     "ROS2/Структура URDF файла.md",
