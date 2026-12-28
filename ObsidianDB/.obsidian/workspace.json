@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ASAN",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +79,7 @@
               "title": "Закладки"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -203,7 +202,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a3d3f2d3c60ec3d9",
+  "active": "88283cefa598f31f",
   "lastOpenFiles": [
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
     "ROS2/Untitled.md",
