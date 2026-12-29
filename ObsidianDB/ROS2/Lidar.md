@@ -3,4 +3,4 @@ Lidar (Light Detection and Ranging) - активный датчик, котор�
 
 Принцип работы
 
-ToF (time of )
+ToF (time of flight, импульсный) - лазер излучает короткий импульс и измерят время возвращения от
