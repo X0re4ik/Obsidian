@@ -24,6 +24,8 @@ https://docs.ros.org/en/foxy/Tutorials/Beginner-Client-Libraries/Creating-Your-F
 ros2 pkg create --build-type ament_cmake ament_python my_first_pkg 
 
 
+## Операции с топиками.
+
 ```bash
 ros2 topic info /scan
 ```
