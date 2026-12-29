@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Паттерны/Thread Pool (пул потоков).md",
+                "file": "ROS2/Lidar.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Thread Pool (пул потоков)"
+              "title": "Lidar"
             }
           }
         ]
@@ -202,8 +202,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "88283cefa598f31f",
+  "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "C++/Паттерны/Thread Pool (пул потоков).md",
+    "ROS2/Lidar.md",
+    "ROS2/Без названия",
     "Обучение/Повторение/cpp-thread-pool/README.md",
     "Дневник/2026-12-28.md",
     "Обучение/Повторение/cpp-thread-pool/2026-12-28.md",
@@ -213,7 +216,6 @@
     "C++/ыыв.md",
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
     "C++/Категории значений в C++.md",
-    "C++/Паттерны/Thread Pool (пул потоков).md",
     "C++/Без названия.md",
     "C++/Паттерны",
     "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
@@ -235,13 +237,11 @@
     "Повторения/Дневник.md",
     "Дневник/2026-12-25.md",
     "Повторения/Сегодня.md",
-    "Повторения/Инструкция.md",
     "Обучение/Повторение/cpp-casts",
     "Обучение/Повторение",
     "Обучение",
     "Дневник",
     "Повторения/Шаблоны",
-    "Повторения/scripts/review.js",
     "22_107.jpg",
     "22_108.jpg",
     "hero 1.jpeg",
