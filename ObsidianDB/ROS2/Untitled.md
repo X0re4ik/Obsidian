@@ -45,4 +45,8 @@ ros2 topic hz /scan
 Узнать частоту публикации данных в топик
 
 
-Посмотреть
+Посмотреть структуру сообщения:
+```bash
+ros2 interface show sensor_msgs/msg/LaserScan
+```
+
