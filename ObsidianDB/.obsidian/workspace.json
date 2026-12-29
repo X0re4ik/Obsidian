@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ROS2/Lidar.md",
+                "file": "ROS2/Untitled.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Lidar"
+              "title": "Untitled"
             }
           }
         ]
@@ -204,9 +204,9 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "ROS2/Lidar.md",
     "lidar.gif",
     "C++/Паттерны/Thread Pool (пул потоков).md",
-    "ROS2/Lidar.md",
     "ROS2/Без названия",
     "Обучение/Повторение/cpp-thread-pool/README.md",
     "Дневник/2026-12-28.md",
@@ -249,7 +249,6 @@
     "22_109.jpg",
     "22_100 1.jpg",
     "hero.jpeg",
-    "Разобрать/Untitled 1.jpeg",
     "Без названия.canvas"
   ]
 }
