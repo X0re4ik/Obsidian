@@ -50,3 +50,9 @@ ros2 topic hz /scan
 ros2 interface show sensor_msgs/msg/LaserScan
 ```
 
+
+
+```bash
+rviz2 --ros-args -p use_sim_time:=true
+```
+
