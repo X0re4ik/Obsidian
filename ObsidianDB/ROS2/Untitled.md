@@ -56,3 +56,6 @@ ros2 interface show sensor_msgs/msg/LaserScan
 rviz2 --ros-args -p use_sim_time:=true
 ```
 
+
+
+ros2 launch --launch-prefix echo ksivi_bringup rviz.launch.py
