@@ -22,3 +22,7 @@ colcon list
 https://docs.ros.org/en/foxy/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html
 
 ros2 pkg create --build-type ament_cmake ament_python my_first_pkg 
+
+
+
+ros2 topic info /scan
