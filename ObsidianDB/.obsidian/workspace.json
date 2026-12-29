@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ROS2/Untitled.md",
+                "file": "C++/Собеседование/А1/А1. Краткий ответ по вопросам ДЗ№1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "А1. Краткий ответ по вопросам ДЗ№1"
             }
           }
         ]
@@ -204,6 +204,7 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "ROS2/Untitled.md",
     "ROS2/Lidar.md",
     "lidar.gif",
     "C++/Паттерны/Thread Pool (пул потоков).md",
@@ -220,7 +221,6 @@
     "C++/Без названия.md",
     "C++/Паттерны",
     "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
-    "ROS2/Untitled.md",
     "ROS2/Архитектура ros2_control.md",
     "ROS2/Создание и регистрация `HardwareComponent`.md",
     "ROS2/Структура URDF файла.md",
