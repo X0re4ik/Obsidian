@@ -204,6 +204,7 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "C++/shared_ptr.md",
     "C++/Категории значений в C++.md",
     "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "C++/Алокаторы памяти в C++.md",
@@ -237,7 +238,6 @@
     "Обучение/Повторение/linux-tcp-sockets/2026-12-27.md",
     "Обучение/Повторение/linux-tcp-sockets/README.md",
     "Обучение/Повторение/linux-tcp-sockets",
-    "AGENTS.md",
     "Обучение/Повторение/cpp-casts",
     "Обучение/Повторение",
     "Обучение",
