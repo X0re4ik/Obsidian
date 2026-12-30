@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Asio/Untitled.md",
+                "file": "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Виды связываний (external, internal, no linkage) для самых маленьких"
             }
           }
         ]
@@ -204,7 +204,13 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
+    "C++/Core Dump.md",
+    "C++/RVO и NRVO.md",
+    "C++/shared_ptr.md",
+    "C++/static_cast; dynamic_cast; reinterpret_cast.md",
     "C++/Multithreading/0100 - Введение.md",
+    "C++/Asio/Untitled.md",
     "C++/Multithreading/0200 - Примитивы синхронизации.md",
     "C++/Multithreading/atomic.md",
     "C++/Multithreading/0101 - Передача объектов в поток.md",
@@ -218,18 +224,12 @@
     "C++/Компиляция/И еще раз про динамические библиотеки.md",
     "C++/Компиляция/dsd.md",
     "C++/Паттерны/Thread Pool (пул потоков).md",
-    "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
     "C++/Санитайзеры/Карточки Anki.md",
-    "C++/Core Dump.md",
-    "C++/RVO и NRVO.md",
     "C++/Сокеты и все, что необходимо знать для того, чтобы создать соединение.md",
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
     "C++/Категории значений в C++.md",
     "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "C++/Алокаторы памяти в C++.md",
-    "C++/static_cast; dynamic_cast; reinterpret_cast.md",
-    "C++/Без названия.md",
-    "C++/Untitled.md",
     "lidar.gif",
     "ROS2/Без названия",
     "Обучение/Повторение/cpp-thread-pool",
