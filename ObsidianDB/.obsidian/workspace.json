@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/shared_ptr.md",
+                "file": "C++/Санитайзеры/Карточки Anki.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "shared_ptr"
+              "title": "Карточки Anki"
             }
           }
         ]
@@ -204,13 +204,18 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
-    "C++/static_cast; dynamic_cast; reinterpret_cast.md",
+    "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
+    "C++/Core Dump.md",
+    "C++/RVO и NRVO.md",
+    "C++/Сокеты и все, что необходимо знать для того, чтобы создать соединение.md",
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
-    "C++/shared_ptr.md",
     "C++/Категории значений в C++.md",
     "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "C++/Алокаторы памяти в C++.md",
+    "C++/static_cast; dynamic_cast; reinterpret_cast.md",
     "C++/Без названия.md",
+    "C++/Untitled.md",
+    "C++/shared_ptr.md",
     "C++/Собеседование/A2/А2. Краткий ответ по вопросам ДЗ№2.md",
     "C++/Собеседование/А1/Ключевые слова.md",
     "C++/Собеседование/А1/А1. Краткий ответ по вопросам ДЗ№1.md",
@@ -223,20 +228,15 @@
     "Дневник/2026-12-28.md",
     "Обучение/Повторение/cpp-thread-pool/2026-12-28.md",
     "Обучение/Повторение/cpp-thread-pool",
-    "C++/Сокеты и все, что необходимо знать для того, чтобы создать соединение.md",
     "_tmp_2274026_154e0b8a",
     "C++/ыыв.md",
     "C++/Паттерны",
-    "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
     "ROS2/Архитектура ros2_control.md",
     "ROS2/Создание и регистрация `HardwareComponent`.md",
     "ROS2/Структура URDF файла.md",
     "ROS2/QoS и DDS.md",
-    "wireshark/Untitled.md",
     "22_1.jpg",
     "22_100.jpg",
-    "Дневник/2026-12-27.md",
-    "Обучение/Повторение/linux-tcp-sockets/2026-12-27.md",
     "Обучение/Повторение/linux-tcp-sockets",
     "Обучение/Повторение/cpp-casts",
     "Обучение/Повторение",
