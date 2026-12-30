@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Санитайзеры/Карточки Anki.md",
+                "file": "C++/Asio/Untitled.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Карточки Anki"
+              "title": "Untitled"
             }
           }
         ]
@@ -204,7 +204,22 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "C++/Multithreading/0100 - Введение.md",
+    "C++/Multithreading/0200 - Примитивы синхронизации.md",
+    "C++/Multithreading/atomic.md",
+    "C++/Multithreading/0101 - Передача объектов в поток.md",
+    "C++/Выравнивание/Вопросы с собеседований.md",
+    "C++/Untitled/ref и reference_wrapper.md",
+    "C++/Untitled 1/memcpy, memmove, strcpy, strncpy.md",
+    "C++/users/Создание проекта.md",
+    "C++/Выравнивание/Теория \"Выравнивание в C++\".md",
+    "C++/Компиляция/Статическая библиотека.md",
+    "C++/Компиляция/Компиляция.md",
+    "C++/Компиляция/И еще раз про динамические библиотеки.md",
+    "C++/Компиляция/dsd.md",
+    "C++/Паттерны/Thread Pool (пул потоков).md",
     "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
+    "C++/Санитайзеры/Карточки Anki.md",
     "C++/Core Dump.md",
     "C++/RVO и NRVO.md",
     "C++/Сокеты и все, что необходимо знать для того, чтобы создать соединение.md",
@@ -215,26 +230,11 @@
     "C++/static_cast; dynamic_cast; reinterpret_cast.md",
     "C++/Без названия.md",
     "C++/Untitled.md",
-    "C++/shared_ptr.md",
-    "C++/Собеседование/A2/А2. Краткий ответ по вопросам ДЗ№2.md",
-    "C++/Собеседование/А1/Ключевые слова.md",
-    "C++/Собеседование/А1/А1. Краткий ответ по вопросам ДЗ№1.md",
-    "ROS2/Untitled.md",
-    "ROS2/Lidar.md",
     "lidar.gif",
-    "C++/Паттерны/Thread Pool (пул потоков).md",
     "ROS2/Без названия",
-    "Обучение/Повторение/cpp-thread-pool/README.md",
-    "Дневник/2026-12-28.md",
-    "Обучение/Повторение/cpp-thread-pool/2026-12-28.md",
     "Обучение/Повторение/cpp-thread-pool",
     "_tmp_2274026_154e0b8a",
-    "C++/ыыв.md",
     "C++/Паттерны",
-    "ROS2/Архитектура ros2_control.md",
-    "ROS2/Создание и регистрация `HardwareComponent`.md",
-    "ROS2/Структура URDF файла.md",
-    "ROS2/QoS и DDS.md",
     "22_1.jpg",
     "22_100.jpg",
     "Обучение/Повторение/linux-tcp-sockets",
