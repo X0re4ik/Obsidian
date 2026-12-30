@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
+                "file": "C++/shared_ptr.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Конструкторы перемещения и копирования. Правило 0-3-5"
+              "title": "shared_ptr"
             }
           }
         ]
@@ -204,6 +204,8 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "C++/static_cast; dynamic_cast; reinterpret_cast.md",
+    "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
     "C++/shared_ptr.md",
     "C++/Категории значений в C++.md",
     "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
@@ -224,7 +226,6 @@
     "C++/Сокеты и все, что необходимо знать для того, чтобы создать соединение.md",
     "_tmp_2274026_154e0b8a",
     "C++/ыыв.md",
-    "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
     "C++/Паттерны",
     "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
     "ROS2/Архитектура ros2_control.md",
@@ -236,7 +237,6 @@
     "22_100.jpg",
     "Дневник/2026-12-27.md",
     "Обучение/Повторение/linux-tcp-sockets/2026-12-27.md",
-    "Обучение/Повторение/linux-tcp-sockets/README.md",
     "Обучение/Повторение/linux-tcp-sockets",
     "Обучение/Повторение/cpp-casts",
     "Обучение/Повторение",
