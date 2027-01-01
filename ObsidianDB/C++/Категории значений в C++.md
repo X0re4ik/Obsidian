@@ -72,4 +72,4 @@ User make_user() {
 
 ## std::move и std::forward
 
-std::move и std::forward ничего не перемещают, это только static_cast, который меняет категрию значения выражения.
+std::move и std::forward ничего не перемещают, это только static_cast, который меняет категрию значения выражения. Cfvj 
