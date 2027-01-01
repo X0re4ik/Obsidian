@@ -5,3 +5,20 @@ SFINAE (Substitution Failure Is Not An Error) - это правило C++, ко�
 
 std::enable_if<Условие, Тип> — инструмент, использующий это правило: при истинном условии в нём есть ::type (по умолчанию void), при ложном его нет, поэтому перегрузка отбрасывается.
 
+```cpp
+template <
+	typename T,
+	std::enable_if_t<std::is_integral_v<T>, bool> = true
+>
+void only_integer(T t) {
+  std::cout << t << '\n';
+}
+
+int main() {
+  only_integer(1);
+  only_integer(1.1);  // Ошибка компиляции
+  return 0;
+}
+```
+
+Рассмотрим детальней работу 
