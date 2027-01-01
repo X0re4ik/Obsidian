@@ -145,3 +145,6 @@ void f(std::string&& t)
 
 Не принимает lvalue
 
+
+
+Разь
