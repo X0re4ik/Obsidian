@@ -1,11 +1,11 @@
 ---
-sr_due: 2027-01-01
-sr_last: null
-sr_interval: 0
-sr_stage: 0
-sr_reps: 0
+sr_due: 2027-01-02
+sr_last: 2027-01-01
+sr_interval: 1
+sr_stage: 1
+sr_reps: 1
 sr_lapses: 0
-sr_status: learning
+sr_status: review
 ---
 
 # Категории значений lvalue и rvalue. `std::move` и `std::forward`
