@@ -76,7 +76,21 @@ std::move и std::forward ничего не перемещают, это тол�
 Общее правило: если объект типа lvalue, то выбирается перегрузка copy, если объект prvalue или xvalue - move перегрузка.
 
 Заметка
-На этапе компиляции можно опредлить тип объекта при помощи библиотеки `<type_traits>` и методов `is_value_reference<decltype(T)>` и `is_rvalue_reference<decltype(T)>`. decltype умеет работать в двух режимах: 
+На этапе компиляции можно опредлить тип объекта при помощи библиотеки `<type_traits>` и методов `is_value_reference<decltype(T)>` и `is_rvalue_reference<decltype(T)>`.
+```cpp
+#include <memory>
+#include <type_traits>
+
+int main() {
+  int lvalue = 10;
+  int value = 10;
+  static_assert(std::is_lvalue_reference<decltype((lvalue))>());
+  static_assert(std::is_rvalue_reference<decltype((std::move(value)))>());
+  return 0;
+}
+```
+
+decltype умеет работать в двух режимах: 
 - `decltype(x)`, где `x` — просто имя (id-expression), возвращает **объявленный тип сущности**. Категория не учитывается.
 - `decltype((x))` или `decltype(любое другое выражение)` возвращает тип выражения, скорректированный по категории.
 ```cpp
@@ -89,3 +103,6 @@ decltype(r)    // int&&   (объявленный тип r)
 decltype((r))  // int&    (имя r — lvalue, хотя тип int&&)
 ```
 
+## Forwarding reference и вывод T
+
+T
