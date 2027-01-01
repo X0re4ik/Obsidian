@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/RVO и NRVO.md",
+                "file": "C++/Категории значений lvalue и rvalue. move и forward..md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "RVO и NRVO"
+              "title": "Категории значений lvalue и rvalue. move и forward."
             }
           }
         ],
@@ -222,10 +222,12 @@
   },
   "active": "5bbe3ab375748a58",
   "lastOpenFiles": [
-    "C++/Core Dump.md",
-    "C++/Алокаторы памяти в C++.md",
-    "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "C++/Итераторы и их инвалидация.md",
+    "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
+    "C++/Алокаторы памяти в C++.md",
+    "C++/shared_ptr.md",
+    "C++/RVO и NRVO.md",
+    "C++/Core Dump.md",
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
     "C++/Сокеты и все, что необходимо знать для того, чтобы создать соединение.md",
     "C++/Категории значений lvalue и rvalue. move и forward..md",
@@ -239,8 +241,6 @@
     "_tmp_2835938_2d8569f5",
     "_tmp_2804592_23fff1d1",
     "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
-    "C++/RVO и NRVO.md",
-    "C++/shared_ptr.md",
     "C++/static_cast; dynamic_cast; reinterpret_cast.md",
     "C++/Multithreading/0100 - Введение.md",
     "C++/Asio/Untitled.md",
