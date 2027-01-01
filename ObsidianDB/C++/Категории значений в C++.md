@@ -174,4 +174,6 @@ rvalue объект, соотвеустенно по алгоритму в k ь�
 T = std::string
 p = std::string&& (std::string + && = std::string&&)
 2) static_cast<T&&>(p)
-static_cast<std::string + &&>(std::string&&) привидет к 
+static_cast<std::string + &&>(std::string&&) привидет к xvalue объекту std::string&&
+3) Ищем перегрузку h(std::string&&), такая есть
+
