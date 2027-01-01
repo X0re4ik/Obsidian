@@ -21,4 +21,11 @@ int main() {
 }
 ```
 
-Рассмотрим детальней работу строчки `std::enable_if_t<std::is_integral_v<T>, bool> = true`. Если тип T соотсвуетсвует числу, то выставить тип bool = true, тогда будет сгенерирована перегрз
+Рассмотрим детальней работу строчки `std::enable_if_t<std::is_integral_v<T>, bool> = true`. Если тип T соотсвуетсвует числу, то выставить тип bool = true, тогда будет сгенерирована перегрузка:
+
+```cpp
+template <typename T, bool = true>
+void only_integer(T t) {
+  std::cout << t << '\n';
+}
+```
