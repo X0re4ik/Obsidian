@@ -170,4 +170,8 @@ p = std::string& (std::string& + && = std::string&)
 
 Второй кейс
 1) k(std::string("x"));
-rvalue объект, соотвеустенно по 
+rvalue объект, соотвеустенно по алгоритму в k ьудет следующее распредление
+T = std::string
+p = std::string&& (std::string + && = std::string&&)
+2) static_cast<T&&>(p)
+static_cast<std::string + &&>(std::string&&) привидет к 
