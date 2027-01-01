@@ -41,8 +41,7 @@
               "title": "Итераторы и их инвалидация"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -220,10 +219,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5bbe3ab375748a58",
+  "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
-    "C++/Категории значений lvalue и rvalue. move и forward..md",
     "Итераторы и их инвалидация.md",
+    "C++/Категории значений lvalue и rvalue. move и forward..md",
     "Дневник/2027-01-01.md",
     "Обучение/Повторение/cpp-value-categories/2027-01-01.md",
     "Обучение/Повторение/cpp-value-categories/README.md",
