@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
+                "file": "C++/Категории значений в C++.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Виды связываний (external, internal, no linkage) для самых маленьких"
+              "title": "Категории значений в C++"
             }
           }
         ]
@@ -204,6 +204,7 @@
   },
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
+    "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "_tmp_2949079_2cea539a",
     "_tmp_2912680_32564870",
     "_tmp_2879903_2d28dc33",
@@ -233,7 +234,6 @@
     "C++/Сокеты и все, что необходимо знать для того, чтобы создать соединение.md",
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
     "C++/Категории значений в C++.md",
-    "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "lidar.gif",
     "ROS2/Без названия",
     "Обучение/Повторение/cpp-thread-pool",
@@ -242,7 +242,6 @@
     "22_1.jpg",
     "22_100.jpg",
     "Обучение/Повторение/linux-tcp-sockets",
-    "Обучение/Повторение/cpp-casts",
     "22_107.jpg",
     "22_108.jpg",
     "hero 1.jpeg",
