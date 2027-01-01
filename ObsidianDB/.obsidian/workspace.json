@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "Категории значений lvalue и rvalue. move и forward."
             }
+          },
+          {
+            "id": "5bbe3ab375748a58",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Без названия.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Без названия"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -202,14 +220,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a3d3f2d3c60ec3d9",
+  "active": "5bbe3ab375748a58",
   "lastOpenFiles": [
+    "C++/Категории значений lvalue и rvalue. move и forward..md",
+    "Без названия.md",
     "Дневник/2027-01-01.md",
     "Обучение/Повторение/cpp-value-categories/2027-01-01.md",
     "Обучение/Повторение/cpp-value-categories/README.md",
     "Обучение/Повторение/cpp-value-categories",
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
-    "C++/Категории значений lvalue и rvalue. move и forward..md",
     "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "_tmp_2949079_2cea539a",
     "_tmp_2912680_32564870",
@@ -235,7 +254,6 @@
     "C++/Компиляция/Компиляция.md",
     "C++/Компиляция/И еще раз про динамические библиотеки.md",
     "C++/Компиляция/dsd.md",
-    "C++/Паттерны/Thread Pool (пул потоков).md",
     "lidar.gif",
     "ROS2/Без названия",
     "Обучение/Повторение/cpp-thread-pool",
