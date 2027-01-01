@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Введение в концепты.md",
+                "file": "C++/SFINAE.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Введение в концепты"
+              "title": "SFINAE"
             }
           }
         ],
@@ -223,7 +223,7 @@
   "active": "5bbe3ab375748a58",
   "lastOpenFiles": [
     "C++/Категории значений lvalue и rvalue. move и forward..md",
-    "C++/Введение в концепты.md",
+    "C++/SFINAE.md",
     "C++/Итераторы и их инвалидация.md",
     "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "C++/Алокаторы памяти в C++.md",
