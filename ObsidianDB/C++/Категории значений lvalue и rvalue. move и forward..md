@@ -107,7 +107,7 @@ User make_user() {
 
 Выражение `lvalue` обычно приводит к выбору копирующей перегрузки, а `prvalue` или `xvalue` позволяет выбрать перегрузку для `T&&`. Однако наличие `rvalue` не гарантирует перемещение: если подходящей move-перегрузки нет, может быть вызвано копирование через `const T&`, а для `prvalue` также применяются правила гарантированного исключения копирования.
 
-## Проверка категории через `decltype` и `<type_traits>`
+### Проверка категории через `decltype` и `<type_traits>`
 
 Категорию выражения можно косвенно проверить на этапе компиляции через `decltype` и типажи `std::is_lvalue_reference_v` и `std::is_rvalue_reference_v`.
 
@@ -142,15 +142,15 @@ int main() {
 int x = 0;
 int&& r = 1;
 
-decltype(x)   // int:   объявленный тип x
-decltype((x)) // int&:  выражение x — lvalue
-decltype(r)   // int&&: объявленный тип r
-decltype((r)) // int&:  выражение r — lvalue, хотя его тип int&&
+using XDeclared = decltype(x);   // int: объявленный тип x
+using XExpression = decltype((x)); // int&: выражение x — lvalue
+using RDeclared = decltype(r);   // int&&: объявленный тип r
+using RExpression = decltype((r)); // int&: выражение r — lvalue
 ```
 
 Важно различать **тип переменной** и **категорию выражения**. Переменная `r` имеет тип `int&&`, но её имя в выражении остаётся `lvalue`.
 
-## Forwarding reference
+### Forwarding reference
 
 Параметр вида `T&&` является *forwarding reference* только тогда, когда `T` выводится для этого параметра в шаблоне. Такой параметр принимает аргумент любой категории, а выведенный `T` сохраняет информацию о том, был исходный аргумент `lvalue` или `rvalue`.
 
@@ -163,7 +163,7 @@ void g(std::string&& s); // обычная rvalue-ссылка, не forwarding 
 
 Параметр `const T&&` также не является forwarding reference.
 
-## `std::move`
+### `std::move`
 
 `std::move` приводит выражение объектного типа к `xvalue`.
 
@@ -188,7 +188,7 @@ std::move(x + 1); // prvalue -> xvalue
 
 Например, при вызове `std::move(x)` для `int x` шаблонный параметр `T` выводится как `int&`. После `remove_reference_t<T>` остаётся `int`, поэтому выполняется `static_cast<int&&>(x)`.
 
-## `std::forward`
+### `std::forward`
 
 `std::forward<T>(value)` условно приводит выражение к `T&&` и таким образом восстанавливает категорию исходного аргумента, закодированную в `T`.
 
@@ -209,7 +209,7 @@ constexpr T&& forward(std::remove_reference_t<T>& value) noexcept {
 
 В отличие от `std::move`, `std::forward<T>` превращает выражение в `xvalue` только тогда, когда исходный аргумент был `rvalue` и `T` не является lvalue-ссылкой.
 
-## Вывод `T` для forwarding reference
+### Вывод `T` для forwarding reference
 
 Рассмотрим шаблон:
 
@@ -236,7 +236,7 @@ void f(T&& value);
 
 Иными словами, если хотя бы одна из ссылок является lvalue-ссылкой, результатом будет lvalue-ссылка.
 
-## Пример: передача исходной категории аргумента
+### Пример: передача исходной категории аргумента
 
 *Шаблон `k` передаёт аргумент в `h`, сохраняя его исходную категорию через `std::forward<T>`.*
 
@@ -260,7 +260,7 @@ int main() {
 }
 ```
 
-### Вызов `k(s)`
+#### Вызов `k(s)`
 
 Аргумент `s` — `lvalue`, поэтому:
 
@@ -277,7 +277,7 @@ static_cast<std::string&>(p);
 
 Результат остаётся `lvalue`, поэтому выбирается перегрузка `h(std::string&)`.
 
-### Вызов `k(std::string{"x"})`
+#### Вызов `k(std::string{"x"})`
 
 Аргумент — `prvalue`, поэтому:
 
