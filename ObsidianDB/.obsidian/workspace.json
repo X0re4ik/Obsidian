@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Категории значений lvalue и rvalue. move и forward..md",
+                "file": "C++/Введение в концепты.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Категории значений lvalue и rvalue. move и forward."
+              "title": "Введение в концепты"
             }
           }
         ],
@@ -222,6 +222,8 @@
   },
   "active": "5bbe3ab375748a58",
   "lastOpenFiles": [
+    "C++/Категории значений lvalue и rvalue. move и forward..md",
+    "C++/Введение в концепты.md",
     "C++/Итераторы и их инвалидация.md",
     "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "C++/Алокаторы памяти в C++.md",
@@ -230,7 +232,6 @@
     "C++/Core Dump.md",
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
     "C++/Сокеты и все, что необходимо знать для того, чтобы создать соединение.md",
-    "C++/Категории значений lvalue и rvalue. move и forward..md",
     "Дневник/2027-01-01.md",
     "Обучение/Повторение/cpp-value-categories/2027-01-01.md",
     "Обучение/Повторение/cpp-value-categories/README.md",
@@ -253,7 +254,6 @@
     "C++/users/Создание проекта.md",
     "C++/Выравнивание/Теория \"Выравнивание в C++\".md",
     "C++/Компиляция/Статическая библиотека.md",
-    "C++/Компиляция/Компиляция.md",
     "lidar.gif",
     "ROS2/Без названия",
     "Обучение/Повторение/cpp-thread-pool",
