@@ -68,3 +68,8 @@ User make_user() {
 
 Полный список `xvalue` значений перечислен [здесь](https://ru.cppreference.com/cpp/language/value_category), перечислим лишь наиболее типичные:
 * вызов функции или выражение перегруженного оператора, возвращаемым типом которых является ссылка rvalue на объект, например `std::move(x)`
+
+
+## std::move и std::forward
+
+std::move и std::forward ничего не перемещают, это только static_cast, который меняет 
