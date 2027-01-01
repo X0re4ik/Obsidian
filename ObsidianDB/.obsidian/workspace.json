@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Категории значений в C++.md",
+                "file": "C++/Категории значений lvalue и.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Категории значений в C++"
+              "title": "Категории значений lvalue и"
             }
           }
         ]
@@ -205,7 +205,7 @@
   "active": "a3d3f2d3c60ec3d9",
   "lastOpenFiles": [
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
-    "C++/Категории значений в C++.md",
+    "C++/Категории значений lvalue и.md",
     "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "_tmp_2949079_2cea539a",
     "_tmp_2912680_32564870",
