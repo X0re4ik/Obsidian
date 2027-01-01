@@ -107,11 +107,4 @@ decltype((r))  // int&    (имя r — lvalue, хотя тип int&&)
 
 T&& с выводимым T - это forwarding reference. Такой параметр принимает аргумент любой категории. Информация о категории аргумента сохраняется в самом T.
 
-РЕализация std::move
-```cpp
-template<typename T>
-constexpr std::remove_reference_t<T>&& move(T&& t) noexcept {
-    return static_cast<std::remove_reference_t<T>&&>(t);
-}
-```
-std::move принимает любое значение по универсальной ссылке.
+std::move любой тип приводит к U&&
