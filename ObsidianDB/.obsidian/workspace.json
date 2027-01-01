@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Алокаторы памяти в C++.md",
+                "file": "C++/RVO и NRVO.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Алокаторы памяти в C++"
+              "title": "RVO и NRVO"
             }
           }
         ],
@@ -222,6 +222,8 @@
   },
   "active": "5bbe3ab375748a58",
   "lastOpenFiles": [
+    "C++/Core Dump.md",
+    "C++/Алокаторы памяти в C++.md",
     "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "C++/Итераторы и их инвалидация.md",
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
@@ -237,7 +239,6 @@
     "_tmp_2835938_2d8569f5",
     "_tmp_2804592_23fff1d1",
     "C++/Санитайзеры/Базовая теория по работе санитайзеров TSan; LSan; TSan.md",
-    "C++/Core Dump.md",
     "C++/RVO и NRVO.md",
     "C++/shared_ptr.md",
     "C++/static_cast; dynamic_cast; reinterpret_cast.md",
@@ -253,7 +254,6 @@
     "C++/Выравнивание/Теория \"Выравнивание в C++\".md",
     "C++/Компиляция/Статическая библиотека.md",
     "C++/Компиляция/Компиляция.md",
-    "C++/Компиляция/И еще раз про динамические библиотеки.md",
     "lidar.gif",
     "ROS2/Без названия",
     "Обучение/Повторение/cpp-thread-pool",
