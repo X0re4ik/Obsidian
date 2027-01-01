@@ -105,4 +105,4 @@ decltype((r))  // int&    (имя r — lvalue, хотя тип int&&)
 
 ## Forwarding reference и вывод T
 
-T
+T&& с выводимым T - это forwarding reference. Такой параметр принимает аргумент любой категории.
