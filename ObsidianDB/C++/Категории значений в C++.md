@@ -114,4 +114,6 @@ constexpr std::remove_reference_t<T>&& move(T&& t) noexcept {
     return static_cast<std::remove_reference_t<T>&&>(t);
 }
 ```
-std::remove_reference_t любой тип приводит к T: 
+std::remove_reference_t любой тип приводит к T, далее добавляется && и итоговый тип всега имеет вид U&&
+
+std::forward устроен чуть сложнее его задача сохранить категорию, с которой пришёл аргумент.
