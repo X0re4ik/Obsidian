@@ -222,6 +222,7 @@
   },
   "active": "5bbe3ab375748a58",
   "lastOpenFiles": [
+    "_tmp_233504_35ee274d",
     "C++/Категории значений lvalue и rvalue. move и forward..md",
     "C++/SFINAE.md",
     "C++/Итераторы и их инвалидация.md",
@@ -253,7 +254,6 @@
     "C++/Untitled 1/memcpy, memmove, strcpy, strncpy.md",
     "C++/users/Создание проекта.md",
     "C++/Выравнивание/Теория \"Выравнивание в C++\".md",
-    "C++/Компиляция/Статическая библиотека.md",
     "lidar.gif",
     "ROS2/Без названия",
     "Обучение/Повторение/cpp-thread-pool",
