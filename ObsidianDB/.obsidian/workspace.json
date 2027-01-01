@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Без названия.md",
+                "file": "Итераторы и их инвалидация.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Без названия"
+              "title": "Итераторы и их инвалидация"
             }
           }
         ],
@@ -223,7 +223,7 @@
   "active": "5bbe3ab375748a58",
   "lastOpenFiles": [
     "C++/Категории значений lvalue и rvalue. move и forward..md",
-    "Без названия.md",
+    "Итераторы и их инвалидация.md",
     "Дневник/2027-01-01.md",
     "Обучение/Повторение/cpp-value-categories/2027-01-01.md",
     "Обучение/Повторение/cpp-value-categories/README.md",
