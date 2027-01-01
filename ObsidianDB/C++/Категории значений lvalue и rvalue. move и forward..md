@@ -13,7 +13,7 @@
 ```
 
 - `glvalue` (*generalized lvalue*) — выражение, которое имеет идентичность: обозначает объект, функцию или битовое поле. Сюда входят `lvalue` и `xvalue`.
-- `rvalue` — выражение, ресурсы обозначаемого объекта которого можно переиспользовать при перемещении. Сюда входят `prvalue` и `xvalue`.
+- `rvalue` — обобщённая категория, которая включает `prvalue` и `xvalue` и позволяет участвовать в выборе семантики перемещения.
 - `prvalue` (*pure rvalue*) — «чистое» значение без идентичности объекта до материализации.
 - `xvalue` (*expiring value*) — выражение с идентичностью объекта, ресурсы которого можно переместить.
 
@@ -83,11 +83,16 @@ const User& user = make_user();
 
 ```cpp
 User& make_user_ref(User& user) {
-    return user;              // выражение user — lvalue
+    return user;
 }
 
 User make_user() {
-    return {"Anton"};        // вызов make_user() — prvalue
+    return {"Anton"};
+}
+
+void example(User& user) {
+    make_user_ref(user); // вызов функции, возвращающей User&, — lvalue
+    make_user();         // вызов функции, возвращающей User, — prvalue
 }
 ```
 
@@ -142,9 +147,9 @@ int main() {
 int x = 0;
 int&& r = 1;
 
-using XDeclared = decltype(x);   // int: объявленный тип x
+using XDeclared = decltype(x);     // int: объявленный тип x
 using XExpression = decltype((x)); // int&: выражение x — lvalue
-using RDeclared = decltype(r);   // int&&: объявленный тип r
+using RDeclared = decltype(r);     // int&&: объявленный тип r
 using RExpression = decltype((r)); // int&: выражение r — lvalue
 ```
 
