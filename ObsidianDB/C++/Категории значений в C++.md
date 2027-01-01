@@ -146,5 +146,19 @@ void f(std::string&& t)
 Не принимает lvalue
 
 
+Лучше всего понять работу опредленяи типа на примере
 
-Разь
+```cpp
+template<class T>
+void k(T&& p) { h(static_cast<T&&>(p)); }
+
+void h(std::string&);
+void h(std::string&&);
+
+std::string s = "hi";
+k(s);
+k(std::string("x"));
+```
+
+1) `k(s)` 
+s - lvalue объект, соотвествуенно по 
