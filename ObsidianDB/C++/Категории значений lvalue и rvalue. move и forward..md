@@ -1,3 +1,13 @@
+---
+sr_due: 2027-01-01
+sr_last: null
+sr_interval: 0
+sr_stage: 0
+sr_reps: 0
+sr_lapses: 0
+sr_status: learning
+---
+
 # Категории значений lvalue и rvalue. `std::move` и `std::forward`
 
 Каждое выражение в C++ характеризуется двумя независимыми свойствами: [типом](https://ru.cppreference.com/w/cpp/language/type) и [категорией значения](https://ru.cppreference.com/w/cpp/language/value_category). Выражение относится ровно к одной из трёх основных категорий: `lvalue`, `xvalue` или `prvalue`. Категории `glvalue` и `rvalue` являются обобщёнными.
