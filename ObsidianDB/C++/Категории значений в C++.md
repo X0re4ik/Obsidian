@@ -165,4 +165,5 @@ s - lvalue объект, соотвествуенно по алгоритму в
 T = std::string&
 p = std::string& (std::string& + && = std::string&)
 2) static_cast<T&&>(p)
-Компилятор увидит эту команду так: 
+Компилятор увидит эту команду так: std::string& ++ && = std::string&, то есть static_cast<std::string&>. Объект будет lvalue
+3) Ищем перегрузку h(std::string&)
