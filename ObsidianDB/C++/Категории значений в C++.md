@@ -76,4 +76,5 @@ std::move и std::forward ничего не перемещают, это тол�
 Общее правило: если объект типа lvalue, то выбирается перегрузка copy, если объект prvalue или xvalue - move перегрузка.
 
 Заметка
-На этапе компиляции можно опредлить тип объекта при помощи библиотеки `<type_traits>` и методов `is_value_reference<T>` и `is_rvalue_reference<decltype>`
+На этапе компиляции можно опредлить тип объекта при помощи библиотеки `<type_traits>` и методов `is_value_reference<decltype(T)>` и `is_rvalue_reference<decltype(T)>`
+
