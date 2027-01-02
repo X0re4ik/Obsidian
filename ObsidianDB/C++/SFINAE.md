@@ -33,3 +33,13 @@ int main() {
 template<typename T>
 concept Имя = Условие;
 ```
+
+Концепты поддерживают requires-выражения
+```cpp
+template <typename T>
+concept Addable = requires(T a, T b) {
+    a + b;
+};
+```
+
+>Для типа T 
