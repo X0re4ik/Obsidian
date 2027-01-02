@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/Категории значений lvalue и rvalue. move и forward..md",
+                "file": "C++/SFINAE.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Категории значений lvalue и rvalue. move и forward."
+              "title": "SFINAE"
             }
           }
         ],
@@ -222,6 +222,7 @@
   },
   "active": "5bbe3ab375748a58",
   "lastOpenFiles": [
+    "C++/Категории значений lvalue и rvalue. move и forward..md",
     "Дневник/2027-01-02.md",
     "Обучение/Повторение/cpp-value-categories/2027-01-02.md",
     "C++/Итераторы и их инвалидация.md",
@@ -232,7 +233,6 @@
     "C++/SFINAE.md",
     "_tmp_263579_0b43047b",
     "_tmp_233504_35ee274d",
-    "C++/Категории значений lvalue и rvalue. move и forward..md",
     "C++/RVO и NRVO.md",
     "C++/Core Dump.md",
     "C++/Конструкторы перемещения и копирования. Правило 0-3-5.md",
