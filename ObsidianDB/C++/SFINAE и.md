@@ -77,4 +77,37 @@ concept HasValueType = requires(const T& t) {
 };
 ```
 
+Пример реализации концепта для простого самописного контейнера:
+```cpp
+template <typename T>
+concept HasSize = requires(const T& t) {
+  {t.size()}->std::convertible_to<std::size_t>;
+};
 
+template <typename T>
+concept SizedAndEmpty = HasSize<T> && requires(const T& t) {
+  {t.empty()}->std::convertible_to<bool>;
+};
+
+template <typename T>
+concept HasValueType = requires(const T& t) {
+  typename T::value_type;
+};
+
+template <typename T>
+concept ContainerLike = HasSize<T> && HasValueType<T> && requires(T & t) {
+  {t.begin()}->std::same_as<typename T::value_type*>;
+  {t.end()}->std::same_as<typename T::value_type*>;
+};
+```
+
+
+Популярные concept-ы из стандартной библиотеки
+
+| Концепт                            | Что проверяет                                                 | Пример                                      |
+| ---------------------------------- | ------------------------------------------------------------- | ------------------------------------------- |
+| `std::same_as<T, U>`               | Точное совпадение типов                                       | `std::same_as<int, int>` → `true`           |
+| `std::convertible_to<From, To>`    | Возможность неявного и явного преобразования                  | `std::convertible_to<int, double>` → `true` |
+| `std::integral<T>`                 | Принадлежность к целочисленным типам, включая `bool` и `char` | `std::integral<double>` → `false`           |
+| `std::derived_from<Derived, Base>` | Публичное однозначное наследование либо совпадение классов    | `std::derived_from<Child, Base>`            |
+| `std::invocable<F, Args...>`       | Возможность вызвать `F` с аргументами типов `Args...`         | `std::invocable<decltype(square), int>`     |
