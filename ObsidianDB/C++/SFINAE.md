@@ -69,3 +69,4 @@ concept SizedAndEmpty = HasSize<T> && requires(const T& t) {
 ```
 
 
+Концепты умееют опредлять наличие вложенных типов.
