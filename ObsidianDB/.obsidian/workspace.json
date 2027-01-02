@@ -222,6 +222,8 @@
   },
   "active": "5bbe3ab375748a58",
   "lastOpenFiles": [
+    "Дневник/2027-01-02.md",
+    "Обучение/Повторение/cpp-value-categories/2027-01-02.md",
     "C++/Итераторы и их инвалидация.md",
     "C++/Виды связываний (external, internal, no linkage) для самых маленьких.md",
     "C++/Алокаторы памяти в C++.md",
@@ -254,7 +256,6 @@
     "C++/Untitled/ref и reference_wrapper.md",
     "C++/Untitled 1/memcpy, memmove, strcpy, strncpy.md",
     "C++/users/Создание проекта.md",
-    "C++/Выравнивание/Теория \"Выравнивание в C++\".md",
     "lidar.gif",
     "ROS2/Без названия",
     "Обучение/Повторение/cpp-thread-pool",
