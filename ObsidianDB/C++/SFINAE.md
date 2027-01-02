@@ -51,3 +51,4 @@ concept Addable = requires(T a, T b) {
 template<typename T> concept HasSize = requires(const T& t) { t.size(); };
 ```
 
+Внтури requires можно указывать не только доступные операции, но и возвращаемый тип 
