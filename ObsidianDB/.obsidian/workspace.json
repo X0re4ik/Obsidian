@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C++/SFINAE.md",
+                "file": "C++/SFINAE и concept в C++20.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "SFINAE"
+              "title": "SFINAE и concept в C++20"
             }
           }
         ],
@@ -230,7 +230,7 @@
     "C++/Алокаторы памяти в C++.md",
     "C++/static_cast; dynamic_cast; reinterpret_cast.md",
     "C++/shared_ptr.md",
-    "C++/SFINAE.md",
+    "C++/SFINAE и concept в C++20.md",
     "_tmp_263579_0b43047b",
     "_tmp_233504_35ee274d",
     "C++/RVO и NRVO.md",
