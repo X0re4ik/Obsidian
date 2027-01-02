@@ -64,6 +64,8 @@ concept HasSize = requires(const T& t) {
 ```cpp
 template <typename T>
 concept SizedAndEmpty = HasSize<T> && requires(const T& t) {
-{t.empty()}->std::convertible_to<bool>;
+	{t.empty()}->std::convertible_to<bool>;
 };
 ```
+
+
