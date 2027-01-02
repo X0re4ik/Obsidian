@@ -59,3 +59,11 @@ concept HasSize = requires(const T& t) {
 };
 ```
 
+Концепты можно объеденять между собой, таким образом строитьбольшие цепочки концептов
+
+```cpp
+template <typename T>
+concept SizedAndEmpty = HasSize<T> && requires(const T& t) {
+{t.empty()}->std::convertible_to<bool>;
+};
+```
