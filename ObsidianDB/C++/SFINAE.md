@@ -69,4 +69,11 @@ concept SizedAndEmpty = HasSize<T> && requires(const T& t) {
 ```
 
 
-Концепты умееют опредлять наличие вложенных типов.
+Концепты умееют опредлять наличие вложенных типов
+```cpp
+template <typename T>
+concept HasValueType = requires(const T& t) {
+	typename T::value_type;
+};
+```
+
