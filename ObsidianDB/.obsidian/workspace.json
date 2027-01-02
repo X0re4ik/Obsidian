@@ -222,6 +222,7 @@
   },
   "active": "5bbe3ab375748a58",
   "lastOpenFiles": [
+    "_tmp_372855_1f5719c8",
     "C++/Категории значений lvalue и rvalue. move и forward..md",
     "Дневник/2027-01-02.md",
     "Обучение/Повторение/cpp-value-categories/2027-01-02.md",
@@ -255,7 +256,6 @@
     "C++/Выравнивание/Вопросы с собеседований.md",
     "C++/Untitled/ref и reference_wrapper.md",
     "C++/Untitled 1/memcpy, memmove, strcpy, strncpy.md",
-    "C++/users/Создание проекта.md",
     "lidar.gif",
     "ROS2/Без названия",
     "Обучение/Повторение/cpp-thread-pool",
