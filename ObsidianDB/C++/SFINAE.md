@@ -44,3 +44,10 @@ concept Addable = requires(T a, T b) {
 
 >Для типа T выражение a + b должно быть корректным
 
+**Пример**
+Напиши концепт `HasSize`, который проверяет, что у объекта типа `T`, доступного через `const T&`, можно вызвать `.size()`.
+**Ответ:**
+```cpp
+template<typename T> concept HasSize = requires(const T& t) { t.size(); };
+```
+
